@@ -1,18 +1,19 @@
 # Revenue-mix extraction TODO — auto-generated
-# Generated:        2026-11-29T09:29:18.221Z
+# Generated:        2026-11-30T10:38:35.987Z
 # Stale threshold:  365 days
-# Universe total:   1467
+# Universe total:   1468
 # Skipped (fresh):  0
-# Skipped (no BSE): 1130
+# Skipped (no BSE): 1134
 # Priority breakdown:
 #   1 — Glow STRONG BUY (NEW): 0
 #   2 — Glow BUY (NEW):        0
-#   3 — Other NEW:             337
+#   3 — Other NEW:             334
 #   4 — STALE (>365d):           0
 # Routine processes TOP 10 rows per daily run.
 #
 # Format: Company Name, BSECode
 Infrax Renewable, 544919
+Kartik Invest., 501151
 Vans Electroengineerings, 544971
 Adon Agro, 544809
 Millworks Technologies, 544826
@@ -53,6 +54,7 @@ Vikram Thermo, 530477
 GRE Renew, 544682
 Infinity Infoway, 544567
 Citizen Solar, 538786
+Yaashvi Jewellers, 544770
 Bansal Roofing, 538546
 Unified Data, 544406
 Goel Construct., 544504
@@ -60,7 +62,6 @@ Indo SMC, 544681
 PNGS Gargi FJ, 543709
 Macfos, 543787
 JD Cables, 544524
-Poojaa Precision Engg., 544844
 Novus Loyalty, 544735
 Foseco Crucible (India), 523160
 Aryaman Capital, 538716
@@ -102,19 +103,17 @@ Maxgrow India, 521167
 Bemco Hydraulics, 522650
 Megamont, 523888
 Nurture Well Industries, 531889
-Titan Biotech, 524717
 B.R.Goyal Infra., 544335
 Kaycee Inds., 504084
 Mishtann Foods, 539594
 CLN Energy, 544347
-AJC Jewel, 544425
+Ahm. Steelcraft, 522273
 Paradeep Pari., 544383
 Pervasive Comm., 517172
 Patel Chem, 544460
 Laxmipati Engg, 537669
 B-Right Real, 543543
 Prime Fresh, 540404
-BharatRohan Air., 544535
 Bhatia Communic., 540956
 Jasch Gauging, 544112
 Sera Investments, 512399
@@ -127,6 +126,7 @@ Keltech Energies, 506528
 Swastika Investm, 530585
 High Energy Bat., 504176
 Shellz India, 544998
+Shree Salasar, 503635
 RNIT AI Solution, 517286
 Golkunda Diamond, 523676
 Bai-Kakaji Poly., 544670
@@ -144,12 +144,14 @@ JOJO, 531910
 Fabtech Cleanrooms, 544332
 Kaka Industries, 543939
 B C C Fuba India, 517246
+Injecto Polymers, 544930
 Hemant Surgical, 543916
 Aelea Commoditi., 544213
 Uni Abex Alloy, 504605
 VVIP Infratech, 544219
 HRS Aluglaze, 544656
 Asarfi Hospital, 543943
+Kreon Finnancial, 530139
 Digilogic Systems, 544684
 Integra Engg., 505358
 CWD, 543378
@@ -168,12 +170,10 @@ Multibase India, 526169
 Hindustan Motors, 500500
 Organic Recyclin, 543997
 Delton Cables, 504240
-Mitsu Chem Plast, 540078
 SBEC Sugar, 532102
 India Gelatine, 531253
 Silverstorm Parks, 544840
 National Fitting, 531289
-Nitin Castings, 508875
 Shivam Chemicals, 544165
 Shiv Texchem, 544272
 Aveer Foods, 543737
@@ -202,7 +202,6 @@ Cosmic CRF, 543928
 India Finsec, 535667
 Sealmatic India, 543782
 Alphalogic Tech., 542770
-Solarium Green, 544354
 United Van Der, 522091
 Maximus Interna., 540401
 Novalum Materials, 539922
@@ -218,12 +217,12 @@ Sayaji (Indore), 544080
 Apollo Finvest, 512437
 Emergent Indust., 506180
 GEE, 504028
-Sh. Hari Chem., 524336
 Beezaasan Exp., 544369
 Supershakti Met., 541701
 Ratnabhumi Dev., 540796
 Coral Labs., 524506
 Regency Fincorp, 540175
+Sh. Hari Chem., 524336
 Coromandel Engg., 533167
 Sunita Tools Ltd, 544001
 Astonea Labs, 544409
@@ -239,7 +238,6 @@ Emerald Leisures, 507265
 Astal Lab, 512600
 Shahlon Silk, 542862
 Expo Engineering, 526614
-S I Paper Mills, 516108
 Kuber Udyog, 539408
 Emrock Corporation, 531676
 Vipul Organics, 530627
@@ -257,9 +255,9 @@ Sancode Tech., 543897
 Josts Engg. Co., 505750
 Aviva Industries, 512109
 Spice LoungeFood, 539895
-Gourmet Gateway, 506134
 Remi Edelstahl, 513043
 Fundviser Capit., 530197
+Photon Capital, 509084
 iSERA Lifesciences, 534920
 Ace Soft. Exp., 531525
 Niyogin Fintech, 538772
@@ -288,6 +286,7 @@ National Perox., 544205
 Vashu Bhagnani, 532011
 Atvo Enterprises, 532090
 Polo Queen Ind., 540717
+Avishkar Infra, 508929
 Blue Pearl Agri, 514440
 Sar Auto Prod., 538992
 Raghuvir Synth, 514316
@@ -314,7 +313,6 @@ Vaarad Ventures, 532320
 Hi-Klass Trading, 542332
 Andhra Petrochem, 500012
 Landmarc Leisur., 532275
-Samor Reality, 543376
 Rudra Ecovation, 514010
 Kisan Mouldings, 530145
 Diksat Transworl, 540151
@@ -337,7 +335,6 @@ Pipan Oils, 538537
 Smaart Tech Services, 523449
 Citurgia Biochem, 506373
 RDB Infrastruc., 533285
-Vega Jewellers, 512026
 PropsharePlatina, 544295
 Cupid Breweries, 512361
 Shah Foods, 519031
