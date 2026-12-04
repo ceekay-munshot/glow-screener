@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:05:42.590Z",
+  "generated_at": "2026-12-04T18:52:10.657Z",
   "source": "Munshot quote API (fastapi.muns.io/stock-data)",
   "note": "Live intraday snapshot per basket ticker. dayHigh/dayLow drive intraday target/SL touch detection; current is the latest traded price.",
   "ticker_count": 7,
@@ -12,11 +12,11 @@
       "dayLow": 440.8,
       "week52High": 519.9,
       "week52Low": 216.8,
-      "ma50": 427.33,
-      "ma200": 365.12,
-      "vol10d": 56730,
+      "ma50": 426.99,
+      "ma200": 365.59,
+      "vol10d": 55091,
       "marketCap": 16623282467.25,
-      "yearlyChangePct": 56.31
+      "yearlyChangePct": 0
     },
     "TPLPLASTEH": {
       "current": 81.81,
@@ -26,11 +26,11 @@
       "dayLow": 81.1,
       "week52High": 91.91,
       "week52Low": 50.01,
-      "ma50": 69.32,
-      "ma200": 69.73,
-      "vol10d": 1123465,
-      "marketCap": 6381425239.56,
-      "yearlyChangePct": 30.53
+      "ma50": 69.41,
+      "ma200": 69.74,
+      "vol10d": 1142987,
+      "marketCap": 6381425430,
+      "yearlyChangePct": 0
     },
     "KRISHNADEF": {
       "current": 1525.4,
@@ -38,13 +38,13 @@
       "prevClose": 1427.5,
       "dayHigh": 1629,
       "dayLow": 1408.1,
-      "week52High": 1462,
+      "week52High": 1629,
       "week52Low": 665,
-      "ma50": 1197.32,
-      "ma200": 1131.62,
-      "vol10d": 119919,
-      "marketCap": 22779390419.78,
-      "yearlyChangePct": 93.1
+      "ma50": 1200.58,
+      "ma200": 1132.4,
+      "vol10d": 187595,
+      "marketCap": 22779390055.2,
+      "yearlyChangePct": 0
     },
     "HESTERBIO": {
       "current": 2291.7,
@@ -54,11 +54,11 @@
       "dayLow": 2268,
       "week52High": 2683.6,
       "week52Low": 1239.3,
-      "ma50": 2231.18,
-      "ma200": 2008.24,
-      "vol10d": 3371,
-      "marketCap": 19495182105.13,
-      "yearlyChangePct": 39.71
+      "ma50": 2232.04,
+      "ma200": 2010.56,
+      "vol10d": 3308,
+      "marketCap": 19495182520.5,
+      "yearlyChangePct": 0
     },
     "MANAKSTEEL": {
       "current": 139.54,
@@ -68,11 +68,11 @@
       "dayLow": 134.33,
       "week52High": 146.67,
       "week52Low": 45.11,
-      "ma50": 115.05,
-      "ma200": 82.7,
-      "vol10d": 101632,
-      "marketCap": 9144620897.01,
-      "yearlyChangePct": 135.02
+      "ma50": 115.19,
+      "ma200": 82.78,
+      "vol10d": 106454,
+      "marketCap": 9144621337,
+      "yearlyChangePct": 0
     },
     "SWARAJ": {
       "current": 427.05,
@@ -82,11 +82,11 @@
       "dayLow": 409.55,
       "week52High": 449.9,
       "week52Low": 219,
-      "ma50": 356.85,
-      "ma200": 318.52,
-      "vol10d": 152055,
-      "marketCap": 11480495854.84,
-      "yearlyChangePct": 69.73
+      "ma50": 358.28,
+      "ma200": 318.72,
+      "vol10d": 169595,
+      "marketCap": 11480496183,
+      "yearlyChangePct": 0
     },
     "AMRUTANJAN": {
       "current": 572.15,
@@ -96,11 +96,11 @@
       "dayLow": 552.55,
       "week52High": 705.45,
       "week52Low": 476.5,
-      "ma50": 509.42,
-      "ma200": 534.36,
-      "vol10d": 55112,
-      "marketCap": 16535182049.72,
-      "yearlyChangePct": -15.29
+      "ma50": 509.69,
+      "ma200": 533.83,
+      "vol10d": 83328,
+      "marketCap": 16535181344.15,
+      "yearlyChangePct": 0
     }
   }
 }
