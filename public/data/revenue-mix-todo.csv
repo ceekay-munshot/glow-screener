@@ -1,25 +1,24 @@
 # Revenue-mix extraction TODO — auto-generated
-# Generated:        2026-12-06T09:29:30.644Z
+# Generated:        2026-12-07T10:33:02.961Z
 # Stale threshold:  365 days
-# Universe total:   1468
+# Universe total:   1459
 # Skipped (fresh):  0
-# Skipped (no BSE): 1134
+# Skipped (no BSE): 1124
 # Priority breakdown:
 #   1 — Glow STRONG BUY (NEW): 0
 #   2 — Glow BUY (NEW):        0
-#   3 — Other NEW:             334
+#   3 — Other NEW:             335
 #   4 — STALE (>365d):           0
 # Routine processes TOP 10 rows per daily run.
 #
 # Format: Company Name, BSECode
 Infrax Renewable, 544919
-Kartik Invest., 501151
 Vans Electroengineerings, 544971
 Adon Agro, 544809
 Millworks Technologies, 544826
 Rajasthan Securities, 526873
 Recode Studios, 544755
-Stellant Secu., 526071
+Mobavenue AI Tech, 539682
 Technocrats Plasma, 544877
 Vegorama Punjabi, 544765
 Complete Sports and Management, 544900
@@ -54,7 +53,6 @@ Vikram Thermo, 530477
 GRE Renew, 544682
 Infinity Infoway, 544567
 Citizen Solar, 538786
-Yaashvi Jewellers, 544770
 Bansal Roofing, 538546
 Unified Data, 544406
 Goel Construct., 544504
@@ -64,6 +62,7 @@ Macfos, 543787
 JD Cables, 544524
 Novus Loyalty, 544735
 Foseco Crucible (India), 523160
+Harmony Capital, 530055
 Aryaman Capital, 538716
 Neetu Yoshi, 544434
 Kalind, 526935
@@ -75,7 +74,6 @@ L. T. Elevator, 544518
 Aptus Pharma, 544529
 Exhicon Events, 543895
 Cryogenic OGS, 544440
-Captain Techno., 540652
 Sugs Lloyd, 544501
 Sayaji Hot. Pune, 544090
 Monarch Surve., 544453
@@ -97,22 +95,22 @@ Prevest Denpro, 543363
 Simplex Castings, 513472
 Sizemasters Tech, 513496
 Schneider APW, 544786
-iStreet Network, 524622
 Om Galaxy, 544922
 Maxgrow India, 521167
 Bemco Hydraulics, 522650
 Megamont, 523888
 Nurture Well Industries, 531889
+Titan Biotech, 524717
 B.R.Goyal Infra., 544335
 Kaycee Inds., 504084
 Mishtann Foods, 539594
 CLN Energy, 544347
 Ahm. Steelcraft, 522273
 Paradeep Pari., 544383
-Pervasive Comm., 517172
 Patel Chem, 544460
 Laxmipati Engg, 537669
 B-Right Real, 543543
+Mother Nutri, 544623
 Prime Fresh, 540404
 Bhatia Communic., 540956
 Jasch Gauging, 544112
@@ -132,17 +130,15 @@ Golkunda Diamond, 523676
 Bai-Kakaji Poly., 544670
 Mahamaya Lifesc., 544611
 Resonance Speci., 524218
-Suditi Industrie, 521113
-Rama Vision, 523289
 Shri Venkatesh, 543373
 HCP Plastene, 526717
 Simm. Marshall, 507998
-Radix Industries, 531412
 RDB Rasayans, 533608
 East India Drums, 523874
 JOJO, 531910
 Fabtech Cleanrooms, 544332
 Kaka Industries, 543939
+Suditi Industrie, 521113
 B C C Fuba India, 517246
 Injecto Polymers, 544930
 Hemant Surgical, 543916
@@ -157,13 +153,13 @@ Integra Engg., 505358
 CWD, 543378
 Intl. Travel Hse, 500213
 Lehar Footwears, 532829
-Sanjiv.Parant., 531569
 Prime Industries, 519299
 Hannah Joseph, 544687
 Mach Travel Solutions, 544248
 India Homes, 513361
 Systematic Inds., 544541
 Magna Electrocas, 517449
+Asston Pharmaceu, 544445
 Ameenji Rubber, 544555
 Talbros Engg., 538987
 Multibase India, 526169
@@ -173,6 +169,7 @@ Delton Cables, 504240
 SBEC Sugar, 532102
 India Gelatine, 531253
 Silverstorm Parks, 544840
+Northern Spirits, 542628
 National Fitting, 531289
 Shivam Chemicals, 544165
 Shiv Texchem, 544272
@@ -187,6 +184,7 @@ Riddhi Steel, 540082
 Suraj Products, 518075
 Nilachal Carbo, 544510
 Monika Alcobev, 544451
+Savera Industrie, 512634
 Apis India, 506166
 Ecoplast, 526703
 Bhavik Enterpris, 544551
@@ -200,10 +198,10 @@ Logica Infoway, 543746
 GLEN Industries, 544444
 Cosmic CRF, 543928
 India Finsec, 535667
+Nitin Castings, 508875
 Sealmatic India, 543782
 Alphalogic Tech., 542770
 United Van Der, 522091
-Maximus Interna., 540401
 Novalum Materials, 539922
 Qualitek Labs, 544091
 Everest Organics, 524790
@@ -222,7 +220,6 @@ Supershakti Met., 541701
 Ratnabhumi Dev., 540796
 Coral Labs., 524506
 Regency Fincorp, 540175
-Sh. Hari Chem., 524336
 Coromandel Engg., 533167
 Sunita Tools Ltd, 544001
 Astonea Labs, 544409
@@ -237,12 +234,10 @@ Emerald Leisures, 507265
 7Seas Enter., 540874
 Astal Lab, 512600
 Shahlon Silk, 542862
-Expo Engineering, 526614
 Kuber Udyog, 539408
 Emrock Corporation, 531676
 Vipul Organics, 530627
-Chatha Foods, 544151
-P. H. Capital, 500143
+AHB Capital, 500143
 SC Agrotech, 526081
 Stovec Inds., 504959
 Asgard Alcobev, 512025
@@ -256,6 +251,7 @@ Josts Engg. Co., 505750
 Aviva Industries, 512109
 Spice LoungeFood, 539895
 Remi Edelstahl, 513043
+Lexora Global, 512345
 Fundviser Capit., 530197
 Photon Capital, 509084
 iSERA Lifesciences, 534920
@@ -274,6 +270,7 @@ Agribio Spirits, 539546
 Nutricircle, 530219
 Yamuna Syndicate, 540980
 Aashka Hospitals, 543346
+Quest Flow, 543982
 Parshva Enterpr., 542694
 Baroda Rayon, 500270
 Jattashankar Ind, 514318
@@ -291,6 +288,7 @@ Blue Pearl Agri, 514440
 Sar Auto Prod., 538992
 Raghuvir Synth, 514316
 Veritas (India), 512229
+FRESITA PROTEINS, 519242
 Ekansh Concept, 531364
 Kinetic Engg., 500240
 Suraj Industries, 526211
@@ -298,9 +296,11 @@ Integ. Proteins, 519606
 Naperol Invest., 500298
 Hercules Investments, 505720
 Satani Bearings, 505703
+Likhami Consult., 539927
 Lak. Electrical, 504258
 AUDROC, 530889
 JTL Defence, 537254
+Wherrelz IT, 543436
 PG Foils, 526747
 Omnitex Industri, 514324
 Evexia Lifecare, 524444
@@ -313,7 +313,7 @@ Vaarad Ventures, 532320
 Hi-Klass Trading, 542332
 Andhra Petrochem, 500012
 Landmarc Leisur., 532275
-Rudra Ecovation, 514010
+CCME Global, 514336
 Kisan Mouldings, 530145
 Diksat Transworl, 540151
 Crescentis Capital, 511571
@@ -334,13 +334,14 @@ Waaree Tech., 539337
 Pipan Oils, 538537
 Smaart Tech Services, 523449
 Citurgia Biochem, 506373
+Switching Tech., 517201
 RDB Infrastruc., 533285
 PropsharePlatina, 544295
-Cupid Breweries, 512361
 Shah Foods, 519031
 Propshare Celestia, 544752
 Tandhan Industries, 512062
 GTV Engineering, 539479
+Axentra Corp, 511634
 Purple Finance, 544191
 Wiscon Industries, 545010
 Transchem, 500422
