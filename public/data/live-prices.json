@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:57:11.644Z",
+  "generated_at": "2026-12-10T00:42:24.863Z",
   "source": "Munshot quote API (fastapi.muns.io/stock-data)",
   "note": "Live intraday snapshot per basket ticker. dayHigh/dayLow drive intraday target/SL touch detection; current is the latest traded price.",
   "ticker_count": 7,
@@ -12,11 +12,11 @@
       "dayLow": 439,
       "week52High": 519.9,
       "week52Low": 216.8,
-      "ma50": 427.45,
-      "ma200": 367.71,
-      "vol10d": 63520,
-      "marketCap": 16794063485.25,
-      "yearlyChangePct": 46.65
+      "ma50": 427.46,
+      "ma200": 368.19,
+      "vol10d": 70979,
+      "marketCap": 16794063258.65,
+      "yearlyChangePct": 0
     },
     "TPLPLASTEH": {
       "current": 85.68,
@@ -26,11 +26,11 @@
       "dayLow": 82.1,
       "week52High": 95.32,
       "week52Low": 50.01,
-      "ma50": 70.37,
+      "ma50": 70.47,
       "ma200": 69.97,
-      "vol10d": 2086115,
-      "marketCap": 6683297063.8,
-      "yearlyChangePct": 30.35
+      "vol10d": 2186832,
+      "marketCap": 6683297040,
+      "yearlyChangePct": 0
     },
     "IVALUE": {
       "current": 312.1,
@@ -40,11 +40,11 @@
       "dayLow": 265,
       "week52High": 321.45,
       "week52Low": 182.35,
-      "ma50": 222.88,
-      "ma200": 245.45,
-      "vol10d": 3093292,
-      "marketCap": 17088617620.19,
-      "yearlyChangePct": -7.2
+      "ma50": 222.64,
+      "ma200": 245.48,
+      "vol10d": 5731086,
+      "marketCap": 17088617286,
+      "yearlyChangePct": 0
     },
     "MGEL": {
       "current": 20.66,
@@ -52,13 +52,13 @@
       "prevClose": 19.37,
       "dayHigh": 20.9,
       "dayLow": 19.34,
-      "week52High": 19.98,
+      "week52High": 20.9,
       "week52Low": 9.53,
-      "ma50": 17.29,
-      "ma200": 14.88,
-      "vol10d": 516824,
-      "marketCap": 6808618645.71,
-      "yearlyChangePct": 34.33
+      "ma50": 17.32,
+      "ma200": 14.89,
+      "vol10d": 555831,
+      "marketCap": 6808618696,
+      "yearlyChangePct": 0
     },
     "BHARATSE": {
       "current": 216.46,
@@ -68,11 +68,11 @@
       "dayLow": 214.04,
       "week52High": 263.18,
       "week52Low": 133.6,
-      "ma50": 207.52,
-      "ma200": 201.06,
-      "vol10d": 159016,
-      "marketCap": 13593688421.63,
-      "yearlyChangePct": 27.97
+      "ma50": 207.32,
+      "ma200": 201.25,
+      "vol10d": 156350,
+      "marketCap": 13593688000,
+      "yearlyChangePct": 0
     },
     "ARIES": {
       "current": 556.15,
@@ -82,11 +82,11 @@
       "dayLow": 556.1,
       "week52High": 575.45,
       "week52Low": 285.35,
-      "ma50": 494.55,
-      "ma200": 401.94,
-      "vol10d": 7994,
-      "marketCap": 7232363452.34,
-      "yearlyChangePct": 79.09
+      "ma50": 495.11,
+      "ma200": 402.19,
+      "vol10d": 8022,
+      "marketCap": 7232363134.85,
+      "yearlyChangePct": 0
     },
     "ALLDIGI": {
       "current": 867.2,
@@ -96,11 +96,11 @@
       "dayLow": 862.05,
       "week52High": 1000,
       "week52Low": 700,
-      "ma50": 811.39,
-      "ma200": 810.08,
-      "vol10d": 23569,
-      "marketCap": 13214676493.21,
-      "yearlyChangePct": 1.41
+      "ma50": 812.2,
+      "ma200": 809.98,
+      "vol10d": 26557,
+      "marketCap": 13214676307.2,
+      "yearlyChangePct": 0
     }
   }
 }
