@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T01:53:30.762Z",
+  "generated_at": "2026-12-14T09:33:00.721Z",
   "source": "Screener saved screen: https://www.screener.in/screens/3929454/glow-screener-below-2000-cr/",
-  "company_count": 1459,
+  "company_count": 1462,
   "failures": 0,
   "columns": [
     "Company",
@@ -45,13 +45,13 @@
     "CF Operations LY",
     "CF Operations PY",
     "CF Operations Series",
-    "OPM 5Year %",
-    "OPM Series",
     "Pledge Series",
     "FII Holding Series",
     "DII Holding Series",
     "Dividend Series",
     "Revenue Series",
-    "PAT Series"
+    "PAT Series",
+    "OPM 5Year %",
+    "OPM Series"
   ]
 }
