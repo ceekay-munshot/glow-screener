@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:40:04.117Z",
+  "generated_at": "2026-12-16T13:45:15.013Z",
   "source": "TradingView technical-analysis pages (via Playwright)",
   "companies": {
     "ATULAUTO": {
@@ -2141,108 +2141,108 @@
     "ALUFLUOR": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 2,
-        "neutral_count": 8
+        "buy_count": 3,
+        "sell_count": 1,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 55.57,
-        "stoch_k": 37.35,
-        "cci_20": 30.11,
-        "adx_14": 16.43,
-        "momentum_10": 3.6,
-        "macd_level": 10.41,
-        "stoch_rsi_fast": 28.34,
-        "williams_r": 48.02,
-        "ultimate_osc": 52.65
+        "rsi_14": 67.69,
+        "stoch_k": 89.7,
+        "cci_20": 136.63,
+        "adx_14": 16.91,
+        "momentum_10": 48.3,
+        "macd_level": 15.86,
+        "stoch_rsi_fast": 91.69,
+        "williams_r": 1.44,
+        "ultimate_osc": 73.8
       },
       "moving_averages": {
-        "ema_10": 643.64,
-        "sma_10": 644.83,
-        "ema_20": 638.42,
-        "sma_20": 654.39,
-        "ema_30": 628.7,
-        "sma_30": 626.16,
-        "ema_50": 606.21,
-        "sma_50": 615.17,
-        "ichimoku_base": 622.4,
-        "vwma_20": 670.87,
-        "hull_9": 640.86
+        "ema_10": 661.39,
+        "sma_10": 652.04,
+        "ema_20": 649.6,
+        "sma_20": 657.71,
+        "ema_30": 638.19,
+        "sma_30": 638.86,
+        "ema_50": 614.64,
+        "sma_50": 618.32,
+        "ichimoku_base": 638.75,
+        "vwma_20": 670.63,
+        "hull_9": 684.67
       },
       "url": "https://in.tradingview.com/symbols/NSE-ALUFLUOR/technicals/",
-      "scraped_at": "2026-12-13T16:04:48.248Z"
+      "scraped_at": "2026-12-16T13:29:34.880Z"
     },
     "AMAL": {
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "sell_count": 2,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 53.44,
-        "stoch_k": 60.33,
-        "cci_20": 102.25,
-        "adx_14": 15.38,
-        "momentum_10": 19.25,
-        "macd_level": 1.98,
-        "stoch_rsi_fast": 83.22,
-        "williams_r": 40.7,
-        "ultimate_osc": 42.57
+        "rsi_14": 48.87,
+        "stoch_k": 43.1,
+        "cci_20": 7.5,
+        "adx_14": 15.27,
+        "momentum_10": 12.05,
+        "macd_level": 1.23,
+        "stoch_rsi_fast": 48.23,
+        "williams_r": 70.39,
+        "ultimate_osc": 42.78
       },
       "moving_averages": {
-        "ema_10": 637.21,
-        "sma_10": 638.04,
-        "ema_20": 632.6,
-        "sma_20": 630.11,
-        "ema_30": 635.72,
-        "sma_30": 616.42,
-        "ema_50": 651.84,
-        "sma_50": 654.88,
+        "ema_10": 635.63,
+        "sma_10": 636.97,
+        "ema_20": 632.59,
+        "sma_20": 629.59,
+        "ema_30": 635.33,
+        "sma_30": 621.56,
+        "ema_50": 650.36,
+        "sma_50": 652.15,
         "ichimoku_base": 621.55,
-        "vwma_20": 633.7,
-        "hull_9": 647.63
+        "vwma_20": 632.74,
+        "hull_9": 640.43
       },
       "url": "https://in.tradingview.com/symbols/NSE-AMAL/technicals/",
-      "scraped_at": "2026-12-14T17:36:52.451Z"
+      "scraped_at": "2026-12-16T13:29:41.281Z"
     },
     "AMANTA": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 1,
-        "neutral_count": 8
+        "buy_count": 0,
+        "sell_count": 2,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 51.78,
-        "stoch_k": 30.65,
-        "cci_20": 60.76,
-        "adx_14": 15.58,
-        "momentum_10": 7,
-        "macd_level": 1.6,
-        "stoch_rsi_fast": 20.09,
-        "williams_r": 45.37,
-        "ultimate_osc": 44.91
+        "rsi_14": 49.18,
+        "stoch_k": 45.42,
+        "cci_20": 74.98,
+        "adx_14": 15.23,
+        "momentum_10": 14.04,
+        "macd_level": 0.86,
+        "stoch_rsi_fast": 39.91,
+        "williams_r": 58.91,
+        "ultimate_osc": 45.21
       },
       "moving_averages": {
-        "ema_10": 208.1,
-        "sma_10": 209.43,
-        "ema_20": 208.31,
-        "sma_20": 214.92,
-        "ema_30": 205.92,
-        "sma_30": 209.15,
-        "ema_50": 200.58,
-        "sma_50": 196.8,
-        "ema_100": 188.3,
-        "sma_100": 188.66,
-        "ema_200": 168.21,
-        "sma_200": 159.73,
-        "ichimoku_base": 216.83,
-        "vwma_20": 217.75,
-        "hull_9": 200.43
+        "ema_10": 207.07,
+        "sma_10": 207.52,
+        "ema_20": 207.71,
+        "sma_20": 212.67,
+        "ema_30": 205.8,
+        "sma_30": 211.63,
+        "ema_50": 200.92,
+        "sma_50": 197.19,
+        "ema_100": 188.95,
+        "sma_100": 189.43,
+        "ema_200": 168.94,
+        "sma_200": 160.73,
+        "ichimoku_base": 217.85,
+        "vwma_20": 213.26,
+        "hull_9": 204.64
       },
       "url": "https://in.tradingview.com/symbols/NSE-AMANTA/technicals/",
-      "scraped_at": "2026-12-14T17:36:58.798Z"
+      "scraped_at": "2026-12-16T13:29:47.652Z"
     },
     "ARHAM": {
       "summary": {
@@ -3229,78 +3229,78 @@
     "AUTOIND": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 4,
+        "buy_count": 3,
+        "sell_count": 1,
         "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 40.25,
-        "stoch_k": 8.81,
-        "cci_20": 215.6,
-        "adx_14": 18.19,
-        "momentum_10": 2.89,
-        "macd_level": 0.7,
-        "stoch_rsi_fast": 0,
-        "williams_r": 95.81,
-        "ultimate_osc": 27.86
+        "rsi_14": 43.19,
+        "stoch_k": 16.48,
+        "cci_20": 134.16,
+        "adx_14": 16.4,
+        "momentum_10": 4.59,
+        "macd_level": 1.29,
+        "stoch_rsi_fast": 19.86,
+        "williams_r": 74.43,
+        "ultimate_osc": 33.42
       },
       "moving_averages": {
-        "ema_10": 76.36,
-        "sma_10": 77.04,
-        "ema_20": 76.99,
-        "sma_20": 77.42,
-        "ema_30": 77.45,
+        "ema_10": 74.67,
+        "sma_10": 75.12,
+        "ema_20": 75.83,
+        "sma_20": 76.6,
+        "ema_30": 76.56,
         "sma_30": 76.95,
-        "ema_50": 78.55,
-        "sma_50": 78.09,
-        "ema_100": 80.01,
-        "sma_100": 82.94,
-        "ema_200": 79.98,
-        "sma_200": 78.74,
-        "ichimoku_base": 78.85,
-        "vwma_20": 78.08,
-        "hull_9": 74.7
+        "ema_50": 77.86,
+        "sma_50": 77.49,
+        "ema_100": 79.57,
+        "sma_100": 82.58,
+        "ema_200": 79.76,
+        "sma_200": 78.64,
+        "ichimoku_base": 77.4,
+        "vwma_20": 77.23,
+        "hull_9": 71.44
       },
       "url": "https://in.tradingview.com/symbols/NSE-AUTOIND/technicals/",
-      "scraped_at": "2026-12-13T16:16:22.861Z"
+      "scraped_at": "2026-12-16T13:29:53.990Z"
     },
     "AVADHSUGAR": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 1,
+        "buy_count": 0,
+        "sell_count": 2,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 52.86,
-        "stoch_k": 78.3,
-        "cci_20": 49.18,
-        "adx_14": 18.34,
-        "momentum_10": 41.35,
-        "macd_level": 26.45,
-        "stoch_rsi_fast": 64.91,
-        "williams_r": 38.53,
-        "ultimate_osc": 53.58
+        "rsi_14": 42.08,
+        "stoch_k": 31.48,
+        "cci_20": 58.51,
+        "adx_14": 18.27,
+        "momentum_10": 88.9,
+        "macd_level": 13.33,
+        "stoch_rsi_fast": 11.87,
+        "williams_r": 95.83,
+        "ultimate_osc": 41.63
       },
       "moving_averages": {
-        "ema_10": 933.2,
-        "sma_10": 942.77,
-        "ema_20": 911.01,
-        "sma_20": 896.17,
-        "ema_30": 896.18,
-        "sma_30": 879.07,
-        "ema_50": 869.36,
-        "sma_50": 887.81,
-        "ema_100": 795.65,
-        "sma_100": 799.04,
-        "ema_200": 687.82,
-        "sma_200": 630.91,
+        "ema_10": 909.82,
+        "sma_10": 930.71,
+        "ema_20": 902.35,
+        "sma_20": 897.64,
+        "ema_30": 892.1,
+        "sma_30": 882.15,
+        "ema_50": 868.93,
+        "sma_50": 890.28,
+        "ema_100": 798.33,
+        "sma_100": 805.53,
+        "ema_200": 691.31,
+        "sma_200": 636.29,
         "ichimoku_base": 890.05,
-        "vwma_20": 901.38,
-        "hull_9": 951.74
+        "vwma_20": 901.26,
+        "hull_9": 877.59
       },
       "url": "https://in.tradingview.com/symbols/NSE-AVADHSUGAR/technicals/",
-      "scraped_at": "2026-12-14T17:47:44.932Z"
+      "scraped_at": "2026-12-16T13:30:00.331Z"
     },
     "AVANA": {
       "summary": {
@@ -4427,78 +4427,78 @@
     "AVONMORE": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 2,
+        "buy_count": 0,
+        "sell_count": 4,
         "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 39.52,
-        "stoch_k": 24.56,
-        "cci_20": 73.33,
-        "adx_14": 10.87,
-        "momentum_10": 0.2,
-        "macd_level": 0.33,
-        "stoch_rsi_fast": 78.66,
-        "williams_r": 72.13,
-        "ultimate_osc": 32.33
+        "rsi_14": 30.25,
+        "stoch_k": 14.98,
+        "cci_20": 172.41,
+        "adx_14": 11.93,
+        "momentum_10": 0.5,
+        "macd_level": 0.36,
+        "stoch_rsi_fast": 43.36,
+        "williams_r": 97.44,
+        "ultimate_osc": 27.78
       },
       "moving_averages": {
-        "ema_10": 10.88,
-        "sma_10": 10.81,
-        "ema_20": 11.11,
-        "sma_20": 11.08,
-        "ema_30": 11.33,
-        "sma_30": 11.43,
-        "ema_50": 11.62,
-        "sma_50": 11.83,
-        "ema_100": 11.91,
-        "sma_100": 12.13,
-        "ema_200": 12.63,
-        "sma_200": 11.87,
-        "ichimoku_base": 11.58,
-        "vwma_20": 11.1,
-        "hull_9": 10.76
+        "ema_10": 10.7,
+        "sma_10": 10.72,
+        "ema_20": 10.97,
+        "sma_20": 10.95,
+        "ema_30": 11.21,
+        "sma_30": 11.27,
+        "ema_50": 11.52,
+        "sma_50": 11.74,
+        "ema_100": 11.85,
+        "sma_100": 12.14,
+        "ema_200": 12.58,
+        "sma_200": 11.82,
+        "ichimoku_base": 11.27,
+        "vwma_20": 10.91,
+        "hull_9": 10.5
       },
       "url": "https://in.tradingview.com/symbols/NSE-AVONMORE/technicals/",
-      "scraped_at": "2026-12-14T17:48:04.109Z"
+      "scraped_at": "2026-12-16T13:30:06.672Z"
     },
     "AVTNPL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
+        "buy_count": 0,
+        "sell_count": 2,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 55.3,
-        "stoch_k": 64.54,
-        "cci_20": 33.87,
-        "adx_14": 32.8,
-        "momentum_10": 6.29,
-        "macd_level": 2.63,
-        "stoch_rsi_fast": 55.9,
-        "williams_r": 44.06,
-        "ultimate_osc": 37.8
+        "rsi_14": 54.82,
+        "stoch_k": 55.81,
+        "cci_20": 31.97,
+        "adx_14": 33.31,
+        "momentum_10": 0.09,
+        "macd_level": 2.27,
+        "stoch_rsi_fast": 35.15,
+        "williams_r": 47.58,
+        "ultimate_osc": 38.36
       },
       "moving_averages": {
-        "ema_10": 104.91,
-        "sma_10": 105.58,
-        "ema_20": 102.94,
-        "sma_20": 102.67,
-        "ema_30": 101.2,
-        "sma_30": 101.12,
-        "ema_50": 98.1,
-        "sma_50": 97.57,
-        "ema_100": 91.55,
-        "sma_100": 90.19,
-        "ema_200": 83.73,
-        "sma_200": 78.32,
+        "ema_10": 104.79,
+        "sma_10": 105.89,
+        "ema_20": 103.24,
+        "sma_20": 103.28,
+        "ema_30": 101.63,
+        "sma_30": 101.72,
+        "ema_50": 98.6,
+        "sma_50": 98.22,
+        "ema_100": 92.06,
+        "sma_100": 90.89,
+        "ema_200": 84.14,
+        "sma_200": 78.71,
         "ichimoku_base": 102.6,
-        "vwma_20": 102.7,
-        "hull_9": 106.44
+        "vwma_20": 104.08,
+        "hull_9": 104.11
       },
       "url": "https://in.tradingview.com/symbols/NSE-AVTNPL/technicals/",
-      "scraped_at": "2026-12-14T17:48:10.625Z"
+      "scraped_at": "2026-12-16T13:30:13.012Z"
     },
     "AWFIS": {
       "summary": {
@@ -5745,40 +5745,40 @@
     "BIRLACABLE": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "buy_count": 4,
+        "sell_count": 1,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 29.98,
-        "stoch_k": 6.83,
-        "cci_20": 199.51,
-        "adx_14": 25.97,
-        "momentum_10": 49.5,
-        "macd_level": 15.87,
-        "stoch_rsi_fast": 6.91,
-        "williams_r": 93.48,
-        "ultimate_osc": 28.08
+        "rsi_14": 35.64,
+        "stoch_k": 13.49,
+        "cci_20": 141.64,
+        "adx_14": 29.69,
+        "momentum_10": 34.55,
+        "macd_level": 17.19,
+        "stoch_rsi_fast": 15.18,
+        "williams_r": 73.91,
+        "ultimate_osc": 34.76
       },
       "moving_averages": {
-        "ema_10": 272.75,
-        "sma_10": 275.59,
-        "ema_20": 285.45,
-        "sma_20": 285.06,
-        "ema_30": 294.82,
-        "sma_30": 300.97,
-        "ema_50": 303.56,
-        "sma_50": 319.41,
-        "ema_100": 293.71,
-        "sma_100": 309.97,
-        "ema_200": 259.06,
-        "sma_200": 237.83,
-        "ichimoku_base": 306.45,
-        "vwma_20": 287.48,
-        "hull_9": 258.9
+        "ema_10": 265.26,
+        "sma_10": 267.01,
+        "ema_20": 278.98,
+        "sma_20": 279.84,
+        "ema_30": 289.19,
+        "sma_30": 297.03,
+        "ema_50": 299.41,
+        "sma_50": 314.2,
+        "ema_100": 291.98,
+        "sma_100": 311.06,
+        "ema_200": 258.87,
+        "sma_200": 238.94,
+        "ichimoku_base": 299.6,
+        "vwma_20": 280.39,
+        "hull_9": 244.25
       },
       "url": "https://in.tradingview.com/symbols/NSE-BIRLACABLE/technicals/",
-      "scraped_at": "2026-12-14T17:52:40.807Z"
+      "scraped_at": "2026-12-16T13:30:19.362Z"
     },
     "BIRLAMONEY": {
       "summary": {
@@ -6003,38 +6003,38 @@
     "BLIL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
+        "buy_count": 1,
         "sell_count": 2,
-        "neutral_count": 9
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 43.21,
-        "stoch_k": 24.42,
-        "cci_20": 126.26,
-        "adx_14": 19.31,
-        "momentum_10": 0.31,
-        "macd_level": 0.14,
-        "stoch_rsi_fast": 5.55,
-        "williams_r": 84.02,
-        "ultimate_osc": 35.25
+        "rsi_14": 39.85,
+        "stoch_k": 11.49,
+        "cci_20": 178.95,
+        "adx_14": 18.22,
+        "momentum_10": 1.29,
+        "macd_level": 0.22,
+        "stoch_rsi_fast": 0,
+        "williams_r": 95.22,
+        "ultimate_osc": 29.58
       },
       "moving_averages": {
-        "ema_10": 64.87,
-        "sma_10": 65,
-        "ema_20": 65,
-        "sma_20": 65.1,
-        "ema_30": 65.1,
+        "ema_10": 64.66,
+        "sma_10": 64.74,
+        "ema_20": 64.86,
+        "sma_20": 64.97,
+        "ema_30": 65,
         "sma_30": 65.28,
-        "ema_50": 65.55,
-        "sma_50": 64.76,
-        "ema_100": 66.99,
-        "sma_100": 67.42,
-        "ichimoku_base": 66.92,
-        "vwma_20": 65.07,
-        "hull_9": 64.58
+        "ema_50": 65.45,
+        "sma_50": 64.74,
+        "ema_100": 66.89,
+        "sma_100": 67.3,
+        "ichimoku_base": 66.87,
+        "vwma_20": 64.97,
+        "hull_9": 64.28
       },
       "url": "https://in.tradingview.com/symbols/NSE-BLIL/technicals/",
-      "scraped_at": "2026-12-14T17:54:20.298Z"
+      "scraped_at": "2026-12-16T13:30:25.772Z"
     },
     "BLKASHYAP": {
       "summary": {
@@ -6077,36 +6077,36 @@
     "BLUECLOUDS": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "buy_count": 1,
+        "sell_count": 2,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 28.75,
-        "stoch_k": 10.19,
-        "cci_20": 148.7,
-        "adx_14": 17.92,
-        "momentum_10": 0.29,
-        "macd_level": 0.65,
-        "stoch_rsi_fast": 65.64,
-        "williams_r": 96.05,
-        "ultimate_osc": 34.28
+        "rsi_14": 23.2,
+        "stoch_k": 2.93,
+        "cci_20": 247.69,
+        "adx_14": 18.05,
+        "momentum_10": 1.03,
+        "macd_level": 0.72,
+        "stoch_rsi_fast": 12.37,
+        "williams_r": 98.42,
+        "ultimate_osc": 24.45
       },
       "moving_averages": {
-        "ema_10": 15.48,
-        "sma_10": 15.46,
-        "ema_20": 15.9,
-        "sma_20": 15.65,
-        "ema_30": 16.39,
-        "sma_30": 16.41,
-        "ema_50": 17.26,
-        "sma_50": 17.59,
-        "ichimoku_base": 16.55,
-        "vwma_20": 15.62,
-        "hull_9": 15.28
+        "ema_10": 15.11,
+        "sma_10": 15.25,
+        "ema_20": 15.63,
+        "sma_20": 15.44,
+        "ema_30": 16.14,
+        "sma_30": 16.14,
+        "ema_50": 17.04,
+        "sma_50": 17.38,
+        "ichimoku_base": 16.23,
+        "vwma_20": 15.54,
+        "hull_9": 14.48
       },
       "url": "https://in.tradingview.com/symbols/NSE-BLUECLOUDS/technicals/",
-      "scraped_at": "2026-12-14T17:56:29.109Z"
+      "scraped_at": "2026-12-16T13:30:32.098Z"
     },
     "BLUEWATER": {
       "summary": {
@@ -7499,40 +7499,40 @@
     "CHEMCON": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
+        "buy_count": 2,
+        "sell_count": 1,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 33.98,
-        "stoch_k": 15.27,
-        "cci_20": 113.59,
-        "adx_14": 32.13,
-        "momentum_10": 9.22,
-        "macd_level": 4.97,
-        "stoch_rsi_fast": 38.3,
-        "williams_r": 92.38,
-        "ultimate_osc": 31.67
+        "rsi_14": 35.08,
+        "stoch_k": 14.35,
+        "cci_20": 155.95,
+        "adx_14": 33.72,
+        "momentum_10": 6.14,
+        "macd_level": 5.17,
+        "stoch_rsi_fast": 14.1,
+        "williams_r": 81,
+        "ultimate_osc": 34.86
       },
       "moving_averages": {
-        "ema_10": 180.17,
-        "sma_10": 180.12,
-        "ema_20": 183.79,
-        "sma_20": 183.73,
-        "ema_30": 187.12,
-        "sma_30": 187.9,
-        "ema_50": 191.43,
-        "sma_50": 196.01,
-        "ema_100": 193.6,
-        "sma_100": 197.62,
-        "ema_200": 193.73,
-        "sma_200": 184.17,
-        "ichimoku_base": 190.74,
-        "vwma_20": 183.32,
-        "hull_9": 178.02
+        "ema_10": 178.28,
+        "sma_10": 178.73,
+        "ema_20": 182.1,
+        "sma_20": 181.39,
+        "ema_30": 185.54,
+        "sma_30": 186.72,
+        "ema_50": 190.13,
+        "sma_50": 194.4,
+        "ema_100": 192.85,
+        "sma_100": 197.57,
+        "ema_200": 193.35,
+        "sma_200": 184.23,
+        "ichimoku_base": 189.87,
+        "vwma_20": 181.53,
+        "hull_9": 173.22
       },
       "url": "https://in.tradingview.com/symbols/NSE-CHEMCON/technicals/",
-      "scraped_at": "2026-12-14T18:02:30.298Z"
+      "scraped_at": "2026-12-16T13:30:38.450Z"
     },
     "CHEMFAB": {
       "summary": {
@@ -7761,78 +7761,78 @@
     "CLEDUCATE": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
+        "buy_count": 1,
         "sell_count": 2,
-        "neutral_count": 9
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 37.13,
-        "stoch_k": 22.63,
-        "cci_20": 137.93,
-        "adx_14": 15.46,
-        "momentum_10": 3.02,
-        "macd_level": 1.1,
-        "stoch_rsi_fast": 21.48,
-        "williams_r": 89.66,
-        "ultimate_osc": 38.21
+        "rsi_14": 35.72,
+        "stoch_k": 11.1,
+        "cci_20": 169.14,
+        "adx_14": 17.52,
+        "momentum_10": 4.35,
+        "macd_level": 1.31,
+        "stoch_rsi_fast": 0,
+        "williams_r": 87.2,
+        "ultimate_osc": 37.34
       },
       "moving_averages": {
-        "ema_10": 48.45,
-        "sma_10": 48.84,
-        "ema_20": 49.39,
-        "sma_20": 49.69,
-        "ema_30": 50.04,
-        "sma_30": 50.73,
-        "ema_50": 51.12,
-        "sma_50": 50.61,
-        "ema_100": 52.86,
-        "sma_100": 54.71,
-        "ema_200": 57,
-        "sma_200": 51.87,
-        "ichimoku_base": 52.27,
-        "vwma_20": 49.41,
-        "hull_9": 47.06
+        "ema_10": 47.67,
+        "sma_10": 47.98,
+        "ema_20": 48.79,
+        "sma_20": 48.94,
+        "ema_30": 49.55,
+        "sma_30": 50.77,
+        "ema_50": 50.73,
+        "sma_50": 50.19,
+        "ema_100": 52.59,
+        "sma_100": 54.45,
+        "ema_200": 56.78,
+        "sma_200": 51.85,
+        "ichimoku_base": 51.9,
+        "vwma_20": 48.98,
+        "hull_9": 45.6
       },
       "url": "https://in.tradingview.com/symbols/NSE-CLEDUCATE/technicals/",
-      "scraped_at": "2026-12-14T18:03:48.279Z"
+      "scraped_at": "2026-12-16T13:30:44.785Z"
     },
     "CLSEL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 1,
+        "buy_count": 0,
+        "sell_count": 3,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 41.92,
-        "stoch_k": 19.68,
-        "cci_20": 36.56,
-        "adx_14": 16.5,
-        "momentum_10": 0.05,
-        "macd_level": 4.97,
-        "stoch_rsi_fast": 32.46,
-        "williams_r": 74.06,
-        "ultimate_osc": 37.73
+        "rsi_14": 41.57,
+        "stoch_k": 39.35,
+        "cci_20": 47.35,
+        "adx_14": 14.62,
+        "momentum_10": 1.7,
+        "macd_level": 4.43,
+        "stoch_rsi_fast": 72.86,
+        "williams_r": 64.47,
+        "ultimate_osc": 31.92
       },
       "moving_averages": {
-        "ema_10": 264.81,
-        "sma_10": 263.27,
-        "ema_20": 268.89,
-        "sma_20": 270.68,
-        "ema_30": 271.69,
-        "sma_30": 276.63,
-        "ema_50": 275.31,
-        "sma_50": 275.52,
-        "ema_100": 278.62,
-        "sma_100": 283.19,
-        "ema_200": 279.37,
-        "sma_200": 276.87,
+        "ema_10": 264.72,
+        "sma_10": 264.02,
+        "ema_20": 268.12,
+        "sma_20": 268.46,
+        "ema_30": 270.81,
+        "sma_30": 276.12,
+        "ema_50": 274.49,
+        "sma_50": 274.81,
+        "ema_100": 278.08,
+        "sma_100": 282.87,
+        "ema_200": 279.08,
+        "sma_200": 276.76,
         "ichimoku_base": 289.2,
-        "vwma_20": 272.06,
-        "hull_9": 261.43
+        "vwma_20": 268.22,
+        "hull_9": 264.38
       },
       "url": "https://in.tradingview.com/symbols/NSE-CLSEL/technicals/",
-      "scraped_at": "2026-12-14T18:03:54.740Z"
+      "scraped_at": "2026-12-16T13:30:51.153Z"
     },
     "CMNL": {
       "summary": {
@@ -8022,7 +8022,7 @@
         "hull_9": 298.27
       },
       "url": "https://in.tradingview.com/symbols/NSE-COMMITTED/technicals/",
-      "scraped_at": "2026-12-14T18:05:54.749Z"
+      "scraped_at": "2026-12-16T13:30:57.536Z"
     },
     "COMPEAU": {
       "summary": {
@@ -9532,35 +9532,35 @@
         "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 67.02,
-        "stoch_k": 87.63,
-        "cci_20": 203.46,
-        "adx_14": 32.13,
-        "momentum_10": 37.37,
-        "macd_level": 4.29,
-        "stoch_rsi_fast": 95.91,
-        "williams_r": 23.75,
-        "ultimate_osc": 57.09
+        "rsi_14": 64.22,
+        "stoch_k": 75.12,
+        "cci_20": 107.78,
+        "adx_14": 32.31,
+        "momentum_10": 32.75,
+        "macd_level": 5.97,
+        "stoch_rsi_fast": 86.41,
+        "williams_r": 27.89,
+        "ultimate_osc": 62.13
       },
       "moving_averages": {
-        "ema_10": 236.1,
-        "sma_10": 230.11,
-        "ema_20": 230.51,
-        "sma_20": 225.06,
-        "ema_30": 229.86,
-        "sma_30": 226.36,
-        "ema_50": 231.64,
-        "sma_50": 230.6,
-        "ema_100": 237.21,
-        "sma_100": 238.44,
-        "ema_200": 250.77,
-        "sma_200": 243.99,
+        "ema_10": 240.81,
+        "sma_10": 236.97,
+        "ema_20": 234.12,
+        "sma_20": 227.36,
+        "ema_30": 232.43,
+        "sma_30": 227.84,
+        "ema_50": 233.09,
+        "sma_50": 231.14,
+        "ema_100": 237.73,
+        "sma_100": 238.46,
+        "ema_200": 250.76,
+        "sma_200": 244.13,
         "ichimoku_base": 236.5,
-        "vwma_20": 233.78,
-        "hull_9": 260.79
+        "vwma_20": 234.91,
+        "hull_9": 259.23
       },
       "url": "https://in.tradingview.com/symbols/NSE-DIAMINESQ/technicals/",
-      "scraped_at": "2026-12-14T18:14:17.319Z"
+      "scraped_at": "2026-12-16T13:31:10.280Z"
     },
     "DICIND": {
       "summary": {
@@ -9905,40 +9905,40 @@
     "DMCC": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 4,
-        "neutral_count": 6
+        "buy_count": 3,
+        "sell_count": 0,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 27.93,
-        "stoch_k": 5.1,
-        "cci_20": 190.12,
-        "adx_14": 27.4,
-        "momentum_10": 21.82,
-        "macd_level": 9.72,
-        "stoch_rsi_fast": 0,
-        "williams_r": 94.54,
-        "ultimate_osc": 26.11
+        "rsi_14": 35.66,
+        "stoch_k": 21.31,
+        "cci_20": 104.15,
+        "adx_14": 28.3,
+        "momentum_10": 13.46,
+        "macd_level": 9.25,
+        "stoch_rsi_fast": 45.13,
+        "williams_r": 71.54,
+        "ultimate_osc": 34.9
       },
       "moving_averages": {
-        "ema_10": 233.11,
-        "sma_10": 234.36,
-        "ema_20": 240,
-        "sma_20": 240,
-        "ema_30": 246.9,
-        "sma_30": 241.1,
-        "ema_50": 257.27,
-        "sma_50": 270.14,
-        "ema_100": 266.88,
-        "sma_100": 278.29,
-        "ema_200": 269.86,
-        "sma_200": 266.25,
-        "ichimoku_base": 240.65,
-        "vwma_20": 241.55,
-        "hull_9": 226.01
+        "ema_10": 231.43,
+        "sma_10": 231.56,
+        "ema_20": 237.83,
+        "sma_20": 238.5,
+        "ema_30": 244.55,
+        "sma_30": 240.7,
+        "ema_50": 255.03,
+        "sma_50": 266.7,
+        "ema_100": 265.36,
+        "sma_100": 277.56,
+        "ema_200": 269.03,
+        "sma_200": 266.16,
+        "ichimoku_base": 240.21,
+        "vwma_20": 240.15,
+        "hull_9": 223.78
       },
       "url": "https://in.tradingview.com/symbols/NSE-DMCC/technicals/",
-      "scraped_at": "2026-12-14T18:16:16.185Z"
+      "scraped_at": "2026-12-16T13:31:16.759Z"
     },
     "DOLATALGO": {
       "summary": {
@@ -10617,40 +10617,40 @@
     "ECOSMOBLTY": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
+        "buy_count": 1,
+        "sell_count": 2,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 37.52,
-        "stoch_k": 13.32,
-        "cci_20": 125.74,
-        "adx_14": 23.49,
-        "momentum_10": 9.76,
-        "macd_level": 1.11,
-        "stoch_rsi_fast": 2.66,
-        "williams_r": 93.53,
-        "ultimate_osc": 27.99
+        "rsi_14": 36.94,
+        "stoch_k": 8.11,
+        "cci_20": 126.95,
+        "adx_14": 22.02,
+        "momentum_10": 9.93,
+        "macd_level": 1.63,
+        "stoch_rsi_fast": 1.69,
+        "williams_r": 92.96,
+        "ultimate_osc": 28.53
       },
       "moving_averages": {
-        "ema_10": 111.61,
-        "sma_10": 112.2,
-        "ema_20": 113.13,
-        "sma_20": 115.99,
-        "ema_30": 113.21,
-        "sma_30": 115.67,
-        "ema_50": 113.26,
-        "sma_50": 111.17,
-        "ema_100": 117.12,
-        "sma_100": 114.41,
-        "ema_200": 135.15,
-        "sma_200": 123.86,
-        "ichimoku_base": 120.12,
-        "vwma_20": 119.26,
-        "hull_9": 108.52
+        "ema_10": 110.21,
+        "sma_10": 110.22,
+        "ema_20": 112.09,
+        "sma_20": 113.97,
+        "ema_30": 112.49,
+        "sma_30": 115.75,
+        "ema_50": 112.81,
+        "sma_50": 111.25,
+        "ema_100": 116.74,
+        "sma_100": 113.99,
+        "ema_200": 134.61,
+        "sma_200": 123.35,
+        "ichimoku_base": 119.8,
+        "vwma_20": 114.26,
+        "hull_9": 107.04
       },
       "url": "https://in.tradingview.com/symbols/NSE-ECOSMOBLTY/technicals/",
-      "scraped_at": "2026-12-14T18:21:13.780Z"
+      "scraped_at": "2026-12-16T13:31:23.090Z"
     },
     "EFACTOR": {
       "summary": {
@@ -11367,40 +11367,40 @@
     "ESCONET": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 2,
-        "neutral_count": 9
+        "buy_count": 3,
+        "sell_count": 1,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 36.1,
-        "stoch_k": 24.57,
-        "cci_20": 188.41,
-        "adx_14": 22.28,
-        "momentum_10": 53.05,
-        "macd_level": 4.01,
-        "stoch_rsi_fast": 12.25,
-        "williams_r": 98.89,
-        "ultimate_osc": 43.08
+        "rsi_14": 38.74,
+        "stoch_k": 10.17,
+        "cci_20": 174.96,
+        "adx_14": 24.01,
+        "momentum_10": 45.3,
+        "macd_level": 9.15,
+        "stoch_rsi_fast": 9.71,
+        "williams_r": 70.61,
+        "ultimate_osc": 43.88
       },
       "moving_averages": {
-        "ema_10": 327.54,
-        "sma_10": 331.35,
-        "ema_20": 334.29,
-        "sma_20": 337.62,
-        "ema_30": 332.21,
-        "sma_30": 350.17,
-        "ema_50": 316.68,
-        "sma_50": 326.34,
-        "ema_100": 273.8,
-        "sma_100": 258.12,
-        "ema_200": 229.58,
-        "sma_200": 191.13,
-        "ichimoku_base": 347.75,
-        "vwma_20": 334.35,
-        "hull_9": 312.27
+        "ema_10": 314.86,
+        "sma_10": 321.78,
+        "ema_20": 326.04,
+        "sma_20": 329.9,
+        "ema_30": 326.77,
+        "sma_30": 344.9,
+        "ema_50": 314.53,
+        "sma_50": 328.09,
+        "ema_100": 274.38,
+        "sma_100": 261.09,
+        "ema_200": 230.75,
+        "sma_200": 192.6,
+        "ichimoku_base": 333.7,
+        "vwma_20": 322.96,
+        "hull_9": 280.82
       },
       "url": "https://in.tradingview.com/symbols/NSE-ESCONET/technicals/",
-      "scraped_at": "2026-12-14T18:24:26.902Z"
+      "scraped_at": "2026-12-16T13:31:29.517Z"
     },
     "ESFL": {
       "summary": {
@@ -12463,38 +12463,38 @@
     "FRONTSP": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
+        "buy_count": 1,
         "sell_count": 2,
-        "neutral_count": 9
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 50.6,
-        "stoch_k": 60.9,
-        "cci_20": 8,
-        "adx_14": 22.4,
-        "momentum_10": 58.4,
-        "macd_level": 27,
-        "stoch_rsi_fast": 39.2,
-        "williams_r": 46.5,
-        "ultimate_osc": 38.7
+        "rsi_14": 44.9,
+        "stoch_k": 31,
+        "cci_20": 49.5,
+        "adx_14": 19.6,
+        "momentum_10": 100.6,
+        "macd_level": 15.1,
+        "stoch_rsi_fast": 4.4,
+        "williams_r": 92.4,
+        "ultimate_osc": 29.4
       },
       "moving_averages": {
-        "ema_10": 1482.8,
-        "sma_10": 1504.9,
-        "ema_20": 1465.1,
-        "sma_20": 1461.5,
-        "ema_30": 1446.1,
-        "sma_30": 1441.7,
-        "ema_50": 1420.4,
-        "sma_50": 1404.1,
-        "ema_100": 1415,
-        "sma_100": 1362.2,
+        "ema_10": 1463.4,
+        "sma_10": 1484.2,
+        "ema_20": 1457.7,
+        "sma_20": 1460.6,
+        "ema_30": 1443.4,
+        "sma_30": 1448.9,
+        "ema_50": 1420.8,
+        "sma_50": 1405,
+        "ema_100": 1415.4,
+        "sma_100": 1363.3,
         "ichimoku_base": 1498.3,
-        "vwma_20": 1429.4,
-        "hull_9": 1466.5
+        "vwma_20": 1429,
+        "hull_9": 1423.9
       },
       "url": "https://in.tradingview.com/symbols/NSE-FRONTSP/technicals/",
-      "scraped_at": "2026-12-14T18:32:46.948Z"
+      "scraped_at": "2026-12-16T13:31:47.418Z"
     },
     "FWSTC": {
       "summary": {
@@ -13105,40 +13105,40 @@
     "GHCLTEXTIL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 1,
+        "buy_count": 0,
+        "sell_count": 2,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 69.23,
-        "stoch_k": 72.18,
-        "cci_20": 111.43,
-        "adx_14": 36.18,
-        "momentum_10": 2.62,
-        "macd_level": 6.64,
-        "stoch_rsi_fast": 60.34,
-        "williams_r": 36.21,
-        "ultimate_osc": 42.48
+        "rsi_14": 48.31,
+        "stoch_k": 32.06,
+        "cci_20": 52.46,
+        "adx_14": 33.67,
+        "momentum_10": 8.59,
+        "macd_level": 4.9,
+        "stoch_rsi_fast": 14,
+        "williams_r": 93.43,
+        "ultimate_osc": 32.99
       },
       "moving_averages": {
-        "ema_10": 153.84,
-        "sma_10": 154.21,
-        "ema_20": 148.74,
-        "sma_20": 148.63,
-        "ema_30": 144.69,
-        "sma_30": 141.7,
-        "ema_50": 139.18,
-        "sma_50": 135.08,
-        "ema_100": 129.51,
-        "sma_100": 130.21,
-        "ema_200": 116.16,
-        "sma_200": 109.62,
+        "ema_10": 151.68,
+        "sma_10": 152.9,
+        "ema_20": 148.5,
+        "sma_20": 150.1,
+        "ema_30": 145.04,
+        "sma_30": 143.56,
+        "ema_50": 139.82,
+        "sma_50": 135.81,
+        "ema_100": 130.21,
+        "sma_100": 130.87,
+        "ema_200": 116.78,
+        "sma_200": 110.29,
         "ichimoku_base": 145.51,
-        "vwma_20": 148.32,
-        "hull_9": 158.73
+        "vwma_20": 148.94,
+        "hull_9": 152.42
       },
       "url": "https://in.tradingview.com/symbols/NSE-GHCLTEXTIL/technicals/",
-      "scraped_at": "2026-12-14T18:34:48.986Z"
+      "scraped_at": "2026-12-16T13:32:00.105Z"
     },
     "GICHSGFIN": {
       "summary": {
@@ -13824,39 +13824,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 2,
-        "neutral_count": 8
+        "sell_count": 1,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 62.33,
-        "stoch_k": 69.17,
-        "cci_20": 122.63,
-        "adx_14": 28.32,
-        "momentum_10": 9.94,
-        "macd_level": 2.79,
-        "stoch_rsi_fast": 62.5,
-        "williams_r": 40.1,
-        "ultimate_osc": 61.32
+        "rsi_14": 54.6,
+        "stoch_k": 55.19,
+        "cci_20": 52.35,
+        "adx_14": 29.16,
+        "momentum_10": 7.53,
+        "macd_level": 2.62,
+        "stoch_rsi_fast": 42.43,
+        "williams_r": 56.62,
+        "ultimate_osc": 57.98
       },
       "moving_averages": {
-        "ema_10": 46.93,
-        "sma_10": 45.41,
-        "ema_20": 44.15,
-        "sma_20": 42.84,
-        "ema_30": 43.05,
-        "sma_30": 40.97,
-        "ema_50": 42.75,
-        "sma_50": 40.85,
-        "ema_100": 43.89,
-        "sma_100": 45.24,
-        "ema_200": 46.45,
-        "sma_200": 44.56,
-        "ichimoku_base": 45.95,
-        "vwma_20": 52.07,
-        "hull_9": 55.04
+        "ema_10": 47.22,
+        "sma_10": 47.2,
+        "ema_20": 44.83,
+        "sma_20": 43.48,
+        "ema_30": 43.66,
+        "sma_30": 41.55,
+        "ema_50": 43.15,
+        "sma_50": 41.04,
+        "ema_100": 44.05,
+        "sma_100": 45.02,
+        "ema_200": 46.48,
+        "sma_200": 44.63,
+        "ichimoku_base": 46.01,
+        "vwma_20": 52.46,
+        "hull_9": 49.79
       },
       "url": "https://in.tradingview.com/symbols/NSE-GOLDTECH/technicals/",
-      "scraped_at": "2026-12-14T18:38:58.386Z"
+      "scraped_at": "2026-12-16T13:32:06.478Z"
     },
     "GOODYEAR": {
       "summary": {
@@ -14013,38 +14013,38 @@
     "GRANDOAK": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 4,
-        "neutral_count": 7
+        "buy_count": 5,
+        "sell_count": 0,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 39.86,
-        "stoch_k": 31.48,
-        "cci_20": 172.49,
-        "adx_14": 23.35,
-        "momentum_10": 1.95,
-        "macd_level": 0.67,
-        "stoch_rsi_fast": 49.3,
-        "williams_r": 88.03,
-        "ultimate_osc": 52.38
+        "rsi_14": 73.52,
+        "stoch_k": 70.66,
+        "cci_20": 457.75,
+        "adx_14": 24.93,
+        "momentum_10": 10.81,
+        "macd_level": 0.58,
+        "stoch_rsi_fast": 66.67,
+        "williams_r": 0,
+        "ultimate_osc": 72.8
       },
       "moving_averages": {
-        "ema_10": 29.83,
-        "sma_10": 29.93,
-        "ema_20": 30.3,
-        "sma_20": 30.25,
-        "ema_30": 30.8,
-        "sma_30": 30.5,
-        "ema_50": 31.76,
-        "sma_50": 32.1,
-        "ema_100": 33.11,
-        "sma_100": 34.39,
-        "ichimoku_base": 30.99,
-        "vwma_20": 30.25,
-        "hull_9": 29.53
+        "ema_10": 32.54,
+        "sma_10": 31.36,
+        "ema_20": 31.67,
+        "sma_20": 30.95,
+        "ema_30": 31.68,
+        "sma_30": 31,
+        "ema_50": 32.22,
+        "sma_50": 32.19,
+        "ema_100": 33.29,
+        "sma_100": 34.36,
+        "ichimoku_base": 34.55,
+        "vwma_20": 38.09,
+        "hull_9": 34.51
       },
       "url": "https://in.tradingview.com/symbols/NSE-GRANDOAK/technicals/",
-      "scraped_at": "2026-12-14T18:40:25.101Z"
+      "scraped_at": "2026-12-16T13:32:12.864Z"
     },
     "GRAVISSHO": {
       "summary": {
@@ -15713,38 +15713,38 @@
     "ICELCO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 2,
+        "buy_count": 1,
+        "sell_count": 1,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 53.32,
-        "stoch_k": 66.13,
-        "cci_20": 2.43,
-        "adx_14": 14.13,
-        "momentum_10": 1.45,
-        "macd_level": 1.44,
-        "stoch_rsi_fast": 70.47,
-        "williams_r": 37.55,
-        "ultimate_osc": 63.56
+        "rsi_14": 54.31,
+        "stoch_k": 68.73,
+        "cci_20": 79.28,
+        "adx_14": 14.27,
+        "momentum_10": 0.9,
+        "macd_level": 1.82,
+        "stoch_rsi_fast": 75.9,
+        "williams_r": 40,
+        "ultimate_osc": 64.19
       },
       "moving_averages": {
-        "ema_10": 125.99,
-        "sma_10": 126,
-        "ema_20": 125.06,
-        "sma_20": 126.5,
-        "ema_30": 124.09,
-        "sma_30": 124.49,
-        "ema_50": 124.36,
-        "sma_50": 118.94,
-        "ema_100": 129.49,
-        "sma_100": 127.11,
+        "ema_10": 127.31,
+        "sma_10": 126.18,
+        "ema_20": 125.97,
+        "sma_20": 126.59,
+        "ema_30": 124.84,
+        "sma_30": 125.64,
+        "ema_50": 124.8,
+        "sma_50": 119.46,
+        "ema_100": 129.52,
+        "sma_100": 126.3,
         "ichimoku_base": 124.93,
-        "vwma_20": 126.06,
-        "hull_9": 127.44
+        "vwma_20": 126.48,
+        "hull_9": 130.74
       },
       "url": "https://in.tradingview.com/symbols/NSE-ICELCO/technicals/",
-      "scraped_at": "2026-12-14T18:52:05.265Z"
+      "scraped_at": "2026-12-16T13:34:22.109Z"
     },
     "ICEMAKE": {
       "summary": {
@@ -16015,40 +16015,40 @@
     "IKIO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 4,
-        "neutral_count": 7
+        "buy_count": 2,
+        "sell_count": 3,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 36.28,
-        "stoch_k": 5.72,
-        "cci_20": 194.21,
-        "adx_14": 15.16,
-        "momentum_10": 12.27,
-        "macd_level": 1.65,
-        "stoch_rsi_fast": 0,
-        "williams_r": 96.3,
-        "ultimate_osc": 27.47
+        "rsi_14": 38.49,
+        "stoch_k": 8.67,
+        "cci_20": 159.86,
+        "adx_14": 16.03,
+        "momentum_10": 13.91,
+        "macd_level": 2.52,
+        "stoch_rsi_fast": 11.17,
+        "williams_r": 91.99,
+        "ultimate_osc": 29.1
       },
       "moving_averages": {
-        "ema_10": 184.78,
-        "sma_10": 186.6,
-        "ema_20": 186.81,
-        "sma_20": 190.04,
-        "ema_30": 187.34,
-        "sma_30": 188.81,
-        "ema_50": 188.24,
-        "sma_50": 184.48,
-        "ema_100": 187.64,
-        "sma_100": 194.79,
-        "ema_200": 185.45,
-        "sma_200": 174.33,
-        "ichimoku_base": 191.45,
-        "vwma_20": 197.54,
-        "hull_9": 178.37
+        "ema_10": 182.44,
+        "sma_10": 183.98,
+        "ema_20": 185.16,
+        "sma_20": 188.09,
+        "ema_30": 186.14,
+        "sma_30": 189.51,
+        "ema_50": 187.43,
+        "sma_50": 183.93,
+        "ema_100": 187.25,
+        "sma_100": 194.15,
+        "ema_200": 185.3,
+        "sma_200": 174.64,
+        "ichimoku_base": 192.11,
+        "vwma_20": 193.42,
+        "hull_9": 174.8
       },
       "url": "https://in.tradingview.com/symbols/NSE-IKIO/technicals/",
-      "scraped_at": "2026-12-14T18:53:58.374Z"
+      "scraped_at": "2026-12-16T13:35:29.983Z"
     },
     "IL&FSENGG": {
       "summary": {
@@ -17441,78 +17441,78 @@
     "JARO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 2,
+        "buy_count": 2,
+        "sell_count": 1,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 47.48,
-        "stoch_k": 45.49,
-        "cci_20": 64.79,
-        "adx_14": 26.05,
-        "momentum_10": 8.35,
-        "macd_level": 2.87,
-        "stoch_rsi_fast": 39.23,
-        "williams_r": 89.42,
-        "ultimate_osc": 42.74
+        "rsi_14": 48.26,
+        "stoch_k": 14.07,
+        "cci_20": 63.04,
+        "adx_14": 25.92,
+        "momentum_10": 0.2,
+        "macd_level": 1.55,
+        "stoch_rsi_fast": 2.4,
+        "williams_r": 80.73,
+        "ultimate_osc": 38.2
       },
       "moving_averages": {
-        "ema_10": 390.54,
-        "sma_10": 389.88,
-        "ema_20": 387.72,
-        "sma_20": 390.57,
-        "ema_30": 387.38,
-        "sma_30": 377.65,
-        "ema_50": 393.53,
-        "sma_50": 382.21,
-        "ema_100": 416.14,
-        "sma_100": 419.2,
-        "ema_200": 452.09,
-        "sma_200": 449.69,
-        "ichimoku_base": 379.25,
-        "vwma_20": 394.02,
-        "hull_9": 396.97
+        "ema_10": 388.24,
+        "sma_10": 389.41,
+        "ema_20": 386.96,
+        "sma_20": 389.96,
+        "ema_30": 386.9,
+        "sma_30": 381.41,
+        "ema_50": 392.76,
+        "sma_50": 381.28,
+        "ema_100": 414.86,
+        "sma_100": 417.48,
+        "ema_200": 450.73,
+        "sma_200": 449.07,
+        "ichimoku_base": 382.5,
+        "vwma_20": 393.86,
+        "hull_9": 382.81
       },
       "url": "https://in.tradingview.com/symbols/NSE-JARO/technicals/",
-      "scraped_at": "2026-12-14T19:01:21.911Z"
+      "scraped_at": "2026-12-16T13:35:36.315Z"
     },
     "JAYAGROGN": {
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 4,
-        "neutral_count": 6
+        "sell_count": 1,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 60.54,
-        "stoch_k": 80.84,
-        "cci_20": 120.75,
-        "adx_14": 19.8,
-        "momentum_10": 21,
-        "macd_level": 5.44,
-        "stoch_rsi_fast": 86.46,
-        "williams_r": 31.15,
-        "ultimate_osc": 59.52
+        "rsi_14": 54.58,
+        "stoch_k": 62.24,
+        "cci_20": 67.95,
+        "adx_14": 23.13,
+        "momentum_10": 10.77,
+        "macd_level": 4.92,
+        "stoch_rsi_fast": 48.32,
+        "williams_r": 42.93,
+        "ultimate_osc": 47.88
       },
       "moving_averages": {
-        "ema_10": 241.11,
-        "sma_10": 238.8,
-        "ema_20": 236.21,
-        "sma_20": 234.89,
-        "ema_30": 233.42,
-        "sma_30": 232.67,
-        "ema_50": 230.28,
-        "sma_50": 225.38,
-        "ema_100": 225.66,
-        "sma_100": 226.64,
-        "ema_200": 221.44,
-        "sma_200": 213.79,
+        "ema_10": 242,
+        "sma_10": 243.35,
+        "ema_20": 238.01,
+        "sma_20": 235.59,
+        "ema_30": 235.19,
+        "sma_30": 235.48,
+        "ema_50": 231.74,
+        "sma_50": 227.06,
+        "ema_100": 226.69,
+        "sma_100": 227.27,
+        "ema_200": 222.08,
+        "sma_200": 214.79,
         "ichimoku_base": 237.7,
-        "vwma_20": 241.57,
-        "hull_9": 252.37
+        "vwma_20": 242.04,
+        "hull_9": 244.29
       },
       "url": "https://in.tradingview.com/symbols/NSE-JAYAGROGN/technicals/",
-      "scraped_at": "2026-12-13T17:36:05.076Z"
+      "scraped_at": "2026-12-16T13:35:42.698Z"
     },
     "JAYBARMARU": {
       "summary": {
@@ -18685,40 +18685,40 @@
     "KOPRAN": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 2,
+        "buy_count": 2,
+        "sell_count": 1,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 51.64,
-        "stoch_k": 48.03,
-        "cci_20": 25.08,
-        "adx_14": 28.15,
-        "momentum_10": 15.05,
-        "macd_level": 6.65,
-        "stoch_rsi_fast": 21.21,
-        "williams_r": 56.78,
-        "ultimate_osc": 39.13
+        "rsi_14": 61.7,
+        "stoch_k": 67.84,
+        "cci_20": 136.34,
+        "adx_14": 30.58,
+        "momentum_10": 9.8,
+        "macd_level": 8.22,
+        "stoch_rsi_fast": 58.93,
+        "williams_r": 13.68,
+        "ultimate_osc": 44.04
       },
       "moving_averages": {
-        "ema_10": 287.08,
-        "sma_10": 291.46,
-        "ema_20": 282.35,
-        "sma_20": 281.11,
-        "ema_30": 277.88,
-        "sma_30": 274.75,
-        "ema_50": 269.44,
-        "sma_50": 269.83,
-        "ema_100": 248.89,
-        "sma_100": 244.92,
-        "ema_200": 221.52,
-        "sma_200": 203.27,
-        "ichimoku_base": 284.06,
-        "vwma_20": 287.84,
-        "hull_9": 285.03
+        "ema_10": 292.66,
+        "sma_10": 293.79,
+        "ema_20": 286.24,
+        "sma_20": 284.47,
+        "ema_30": 281.1,
+        "sma_30": 278.71,
+        "ema_50": 272.07,
+        "sma_50": 270.96,
+        "ema_100": 251.04,
+        "sma_100": 247,
+        "ema_200": 223.14,
+        "sma_200": 205.01,
+        "ichimoku_base": 285.36,
+        "vwma_20": 290.39,
+        "hull_9": 294.22
       },
       "url": "https://in.tradingview.com/symbols/NSE-KOPRAN/technicals/",
-      "scraped_at": "2026-12-14T19:09:59.442Z"
+      "scraped_at": "2026-12-16T13:35:55.384Z"
     },
     "KOTARISUG": {
       "summary": {
@@ -18838,37 +18838,37 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 2,
-        "sell_count": 1,
-        "neutral_count": 8
+        "sell_count": 2,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 41.65,
-        "stoch_k": 14.5,
-        "cci_20": 72.98,
-        "adx_14": 12.69,
-        "momentum_10": 3.31,
-        "macd_level": 4.08,
-        "stoch_rsi_fast": 42.11,
-        "williams_r": 83.58,
-        "ultimate_osc": 35.71
+        "rsi_14": 40.49,
+        "stoch_k": 16.08,
+        "cci_20": 96.93,
+        "adx_14": 11.29,
+        "momentum_10": 0.6,
+        "macd_level": 3.87,
+        "stoch_rsi_fast": 50.38,
+        "williams_r": 94.6,
+        "ultimate_osc": 28.5
       },
       "moving_averages": {
-        "ema_10": 111.06,
-        "sma_10": 110.31,
-        "ema_20": 113.81,
-        "sma_20": 113.24,
-        "ema_30": 116.86,
-        "sma_30": 116.83,
-        "ema_50": 122.65,
-        "sma_50": 124.72,
-        "ema_100": 135,
-        "sma_100": 136.21,
+        "ema_10": 110.38,
+        "sma_10": 110.32,
+        "ema_20": 112.96,
+        "sma_20": 111.79,
+        "ema_30": 115.89,
+        "sma_30": 117.27,
+        "ema_50": 121.61,
+        "sma_50": 123.17,
+        "ema_100": 133.99,
+        "sma_100": 135.07,
         "ichimoku_base": 123.73,
-        "vwma_20": 112.71,
-        "hull_9": 109.76
+        "vwma_20": 111.84,
+        "hull_9": 108.3
       },
       "url": "https://in.tradingview.com/symbols/NSE-KOTIC/technicals/",
-      "scraped_at": "2026-12-14T19:11:53.141Z"
+      "scraped_at": "2026-12-16T13:36:01.748Z"
     },
     "KOTYARK": {
       "summary": {
@@ -18949,40 +18949,40 @@
     "KRISHIVAL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 1,
-        "neutral_count": 9
+        "buy_count": 3,
+        "sell_count": 0,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 43.93,
-        "stoch_k": 63.09,
-        "cci_20": 35.45,
-        "adx_14": 27.9,
-        "momentum_10": 1.35,
-        "macd_level": 3.94,
-        "stoch_rsi_fast": 60.5,
-        "williams_r": 34.88,
-        "ultimate_osc": 40.49
+        "rsi_14": 57.36,
+        "stoch_k": 68.73,
+        "cci_20": 149.39,
+        "adx_14": 25.5,
+        "momentum_10": 12.65,
+        "macd_level": 2.31,
+        "stoch_rsi_fast": 89.78,
+        "williams_r": 10.78,
+        "ultimate_osc": 48.23
       },
       "moving_averages": {
-        "ema_10": 344.74,
-        "sma_10": 344.59,
-        "ema_20": 346.75,
-        "sma_20": 345.62,
-        "ema_30": 350.51,
-        "sma_30": 347.85,
-        "ema_50": 358.62,
-        "sma_50": 358.46,
-        "ema_100": 369.66,
-        "sma_100": 380.81,
-        "ema_200": 372.39,
-        "sma_200": 370.67,
-        "ichimoku_base": 348.28,
-        "vwma_20": 345.86,
-        "hull_9": 343.92
+        "ema_10": 347.25,
+        "sma_10": 346.31,
+        "ema_20": 347.73,
+        "sma_20": 345.49,
+        "ema_30": 350.71,
+        "sma_30": 348,
+        "ema_50": 358.11,
+        "sma_50": 356.51,
+        "ema_100": 368.97,
+        "sma_100": 380.04,
+        "ema_200": 371.98,
+        "sma_200": 370.93,
+        "ichimoku_base": 347.28,
+        "vwma_20": 346.65,
+        "hull_9": 348.98
       },
       "url": "https://in.tradingview.com/symbols/NSE-KRISHIVAL/technicals/",
-      "scraped_at": "2026-12-14T19:12:18.662Z"
+      "scraped_at": "2026-12-16T13:36:08.138Z"
     },
     "KRISHNADEF": {
       "summary": {
@@ -20646,39 +20646,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 4,
-        "neutral_count": 6
+        "sell_count": 1,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 72.19,
-        "stoch_k": 70,
-        "cci_20": 127.51,
-        "adx_14": 51.07,
-        "momentum_10": 43.4,
-        "macd_level": 15.47,
-        "stoch_rsi_fast": 80.18,
-        "williams_r": 34.86,
-        "ultimate_osc": 49.29
+        "rsi_14": 60.86,
+        "stoch_k": 60.05,
+        "cci_20": 63.52,
+        "adx_14": 50.85,
+        "momentum_10": 27.55,
+        "macd_level": 14.68,
+        "stoch_rsi_fast": 51.1,
+        "williams_r": 51.5,
+        "ultimate_osc": 45.8
       },
       "moving_averages": {
-        "ema_10": 288.71,
-        "sma_10": 284.05,
-        "ema_20": 275.57,
-        "sma_20": 271.29,
-        "ema_30": 266.9,
-        "sma_30": 264.16,
-        "ema_50": 255.86,
-        "sma_50": 247.48,
-        "ema_100": 240.54,
-        "sma_100": 237.88,
-        "ema_200": 222.13,
-        "sma_200": 214.18,
-        "ichimoku_base": 283.45,
-        "vwma_20": 290.97,
-        "hull_9": 315.96
+        "ema_10": 291.01,
+        "sma_10": 291.76,
+        "ema_20": 279.27,
+        "sma_20": 274.52,
+        "ema_30": 270.55,
+        "sma_30": 267.93,
+        "ema_50": 258.96,
+        "sma_50": 250.54,
+        "ema_100": 242.72,
+        "sma_100": 239.49,
+        "ema_200": 223.6,
+        "sma_200": 215.38,
+        "ichimoku_base": 285.25,
+        "vwma_20": 293.7,
+        "hull_9": 302.23
       },
       "url": "https://in.tradingview.com/symbols/NSE-MANCREDIT/technicals/",
-      "scraped_at": "2026-12-14T19:23:29.457Z"
+      "scraped_at": "2026-12-16T13:36:20.855Z"
     },
     "MANOMAY": {
       "summary": {
@@ -22033,40 +22033,40 @@
     "MODIS": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 2,
-        "neutral_count": 7
+        "buy_count": 1,
+        "sell_count": 1,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 49.58,
-        "stoch_k": 28.34,
-        "cci_20": 114.2,
-        "adx_14": 25.86,
-        "momentum_10": 27.6,
-        "macd_level": 1.72,
-        "stoch_rsi_fast": 11,
-        "williams_r": 62.68,
-        "ultimate_osc": 38.36
+        "rsi_14": 50.62,
+        "stoch_k": 37.6,
+        "cci_20": 50.97,
+        "adx_14": 22.7,
+        "momentum_10": 16.4,
+        "macd_level": 1.14,
+        "stoch_rsi_fast": 33.72,
+        "williams_r": 60.71,
+        "ultimate_osc": 38.05
       },
       "moving_averages": {
-        "ema_10": 434.02,
-        "sma_10": 436,
-        "ema_20": 435.5,
-        "sma_20": 445.76,
-        "ema_30": 431.56,
-        "sma_30": 437.25,
-        "ema_50": 421.74,
-        "sma_50": 419.04,
-        "ema_100": 403.19,
-        "sma_100": 401.22,
-        "ema_200": 377.82,
-        "sma_200": 369.03,
+        "ema_10": 433.6,
+        "sma_10": 431.91,
+        "ema_20": 434.99,
+        "sma_20": 443.15,
+        "ema_30": 431.7,
+        "sma_30": 439.89,
+        "ema_50": 422.58,
+        "sma_50": 421.54,
+        "ema_100": 404.35,
+        "sma_100": 401.77,
+        "ema_200": 378.9,
+        "sma_200": 370.09,
         "ichimoku_base": 441.95,
-        "vwma_20": 447.57,
-        "hull_9": 421.6
+        "vwma_20": 441.57,
+        "hull_9": 429.8
       },
       "url": "https://in.tradingview.com/symbols/NSE-MODIS/technicals/",
-      "scraped_at": "2026-12-14T19:32:57.237Z"
+      "scraped_at": "2026-12-16T13:38:36.426Z"
     },
     "MODISONLTD": {
       "summary": {
@@ -22185,40 +22185,40 @@
     "MONEYBOXX": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
+        "buy_count": 1,
+        "sell_count": 2,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 33.31,
-        "stoch_k": 19.93,
-        "cci_20": 327.83,
-        "adx_14": 22.05,
-        "momentum_10": 5.06,
-        "macd_level": 1.37,
-        "stoch_rsi_fast": 55.63,
-        "williams_r": 95.61,
-        "ultimate_osc": 38.53
+        "rsi_14": 32.19,
+        "stoch_k": 7.61,
+        "cci_20": 265.34,
+        "adx_14": 25.36,
+        "momentum_10": 5.62,
+        "macd_level": 1.69,
+        "stoch_rsi_fast": 4.78,
+        "williams_r": 91.27,
+        "ultimate_osc": 32.69
       },
       "moving_averages": {
-        "ema_10": 39.83,
-        "sma_10": 40.13,
-        "ema_20": 40.77,
-        "sma_20": 40.69,
-        "ema_30": 41.84,
-        "sma_30": 41,
-        "ema_50": 44.14,
-        "sma_50": 44.52,
-        "ema_100": 49.23,
-        "sma_100": 50.11,
-        "ema_200": 55.38,
-        "sma_200": 59.08,
-        "ichimoku_base": 40.75,
-        "vwma_20": 39.81,
-        "hull_9": 39.01
+        "ema_10": 38.7,
+        "sma_10": 39.2,
+        "ema_20": 39.99,
+        "sma_20": 40.13,
+        "ema_30": 41.16,
+        "sma_30": 40.55,
+        "ema_50": 43.55,
+        "sma_50": 43.8,
+        "ema_100": 48.73,
+        "sma_100": 49.67,
+        "ema_200": 55.01,
+        "sma_200": 58.83,
+        "ichimoku_base": 40.16,
+        "vwma_20": 39.56,
+        "hull_9": 36.34
       },
       "url": "https://in.tradingview.com/symbols/NSE-MONEYBOXX/technicals/",
-      "scraped_at": "2026-12-14T19:33:29.433Z"
+      "scraped_at": "2026-12-16T13:38:42.794Z"
     },
     "MONTECARLO": {
       "summary": {
@@ -23725,40 +23725,40 @@
     "NIPPOBATRY": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
+        "buy_count": 1,
+        "sell_count": 1,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 46.04,
-        "stoch_k": 27.31,
-        "cci_20": 26.01,
-        "adx_14": 10.35,
-        "momentum_10": 2.1,
-        "macd_level": 3.81,
-        "stoch_rsi_fast": 68.94,
-        "williams_r": 61.5,
-        "ultimate_osc": 34.86
+        "rsi_14": 39.27,
+        "stoch_k": 24.4,
+        "cci_20": 84.03,
+        "adx_14": 9.74,
+        "momentum_10": 9.7,
+        "macd_level": 3.82,
+        "stoch_rsi_fast": 62.45,
+        "williams_r": 89.64,
+        "ultimate_osc": 33.38
       },
       "moving_averages": {
-        "ema_10": 295.28,
-        "sma_10": 294.81,
-        "ema_20": 298,
-        "sma_20": 297.32,
-        "ema_30": 300.58,
-        "sma_30": 302.96,
-        "ema_50": 305.14,
-        "sma_50": 304.91,
-        "ema_100": 315.06,
-        "sma_100": 315.33,
-        "ema_200": 335.9,
-        "sma_200": 326.48,
+        "ema_10": 294.17,
+        "sma_10": 293.63,
+        "ema_20": 296.91,
+        "sma_20": 296.21,
+        "ema_30": 299.51,
+        "sma_30": 302.3,
+        "ema_50": 304.13,
+        "sma_50": 303.93,
+        "ema_100": 314.16,
+        "sma_100": 314.62,
+        "ema_200": 335.03,
+        "sma_200": 325.98,
         "ichimoku_base": 308.25,
-        "vwma_20": 297.34,
-        "hull_9": 293.5
+        "vwma_20": 296.17,
+        "hull_9": 294.24
       },
       "url": "https://in.tradingview.com/symbols/NSE-NIPPOBATRY/technicals/",
-      "scraped_at": "2026-12-14T19:42:08.874Z"
+      "scraped_at": "2026-12-16T13:39:50.585Z"
     },
     "NITIRAJ": {
       "summary": {
@@ -23952,77 +23952,77 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 2,
-        "sell_count": 1,
-        "neutral_count": 8
+        "sell_count": 0,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 48.68,
-        "stoch_k": 45.6,
-        "cci_20": 41.5,
-        "adx_14": 28.07,
-        "momentum_10": 16.15,
-        "macd_level": 1.12,
-        "stoch_rsi_fast": 61.37,
-        "williams_r": 62.95,
-        "ultimate_osc": 50.67
+        "rsi_14": 49.05,
+        "stoch_k": 33.25,
+        "cci_20": 0.88,
+        "adx_14": 25.11,
+        "momentum_10": 20.35,
+        "macd_level": 1.8,
+        "stoch_rsi_fast": 46.6,
+        "williams_r": 63.13,
+        "ultimate_osc": 49.67
       },
       "moving_averages": {
-        "ema_10": 624.91,
-        "sma_10": 621.44,
-        "ema_20": 623.31,
-        "sma_20": 616.38,
-        "ema_30": 626.74,
-        "sma_30": 620.14,
-        "ema_50": 638.1,
-        "sma_50": 633.34,
-        "ema_100": 669.7,
-        "sma_100": 671.85,
-        "ema_200": 730.39,
-        "sma_200": 725.23,
+        "ema_10": 622.57,
+        "sma_10": 623.74,
+        "ema_20": 622.27,
+        "sma_20": 616.24,
+        "ema_30": 625.59,
+        "sma_30": 620.12,
+        "ema_50": 636.51,
+        "sma_50": 632.34,
+        "ema_100": 667.65,
+        "sma_100": 669.46,
+        "ema_200": 728.16,
+        "sma_200": 723.07,
         "ichimoku_base": 633.03,
-        "vwma_20": 622.68,
-        "hull_9": 640.98
+        "vwma_20": 622.67,
+        "hull_9": 617.4
       },
       "url": "https://in.tradingview.com/symbols/NSE-NUCLEUS/technicals/",
-      "scraped_at": "2026-12-14T19:43:41.981Z"
+      "scraped_at": "2026-12-16T13:39:56.949Z"
     },
     "NURECA": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 3,
-        "sell_count": 2,
-        "neutral_count": 6
+        "buy_count": 1,
+        "sell_count": 3,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 47.09,
-        "stoch_k": 12.47,
-        "cci_20": 30.41,
-        "adx_14": 16.14,
-        "momentum_10": 2.35,
-        "macd_level": 2.15,
-        "stoch_rsi_fast": 20.01,
-        "williams_r": 81.16,
-        "ultimate_osc": 27.08
+        "rsi_14": 46.54,
+        "stoch_k": 27.25,
+        "cci_20": 23.83,
+        "adx_14": 15.98,
+        "momentum_10": 1,
+        "macd_level": 1.81,
+        "stoch_rsi_fast": 70.72,
+        "williams_r": 74.85,
+        "ultimate_osc": 28.35
       },
       "moving_averages": {
-        "ema_10": 303,
-        "sma_10": 302.65,
-        "ema_20": 304.27,
-        "sma_20": 303.97,
-        "ema_30": 306.16,
-        "sma_30": 303.86,
-        "ema_50": 309.05,
-        "sma_50": 311.13,
-        "ema_100": 307.18,
+        "ema_10": 303.18,
+        "sma_10": 303,
+        "ema_20": 304.15,
+        "sma_20": 304.58,
+        "ema_30": 305.84,
+        "sma_30": 303.98,
+        "ema_50": 308.63,
+        "sma_50": 309.49,
+        "ema_100": 307.05,
         "sma_100": 320.7,
-        "ema_200": 297.46,
-        "sma_200": 288.46,
+        "ema_200": 297.58,
+        "sma_200": 288.59,
         "ichimoku_base": 311.13,
-        "vwma_20": 306.94,
-        "hull_9": 301.26
+        "vwma_20": 307.86,
+        "hull_9": 302.52
       },
       "url": "https://in.tradingview.com/symbols/NSE-NURECA/technicals/",
-      "scraped_at": "2026-12-14T19:43:48.491Z"
+      "scraped_at": "2026-12-16T13:40:03.372Z"
     },
     "OAL": {
       "summary": {
@@ -25297,40 +25297,40 @@
     "PASUPTAC": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
-        "neutral_count": 8
+        "buy_count": 2,
+        "sell_count": 2,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 34.26,
-        "stoch_k": 5.9,
-        "cci_20": 143.7,
-        "adx_14": 15.83,
-        "momentum_10": 6.75,
-        "macd_level": 1.74,
-        "stoch_rsi_fast": 9.46,
-        "williams_r": 95.12,
-        "ultimate_osc": 26.35
+        "rsi_14": 34.77,
+        "stoch_k": 8.92,
+        "cci_20": 143.6,
+        "adx_14": 17.77,
+        "momentum_10": 4.71,
+        "macd_level": 1.96,
+        "stoch_rsi_fast": 4.31,
+        "williams_r": 91.15,
+        "ultimate_osc": 26.76
       },
       "moving_averages": {
-        "ema_10": 65.46,
-        "sma_10": 65.85,
-        "ema_20": 66.94,
-        "sma_20": 67.31,
-        "ema_30": 67.85,
-        "sma_30": 68.79,
-        "ema_50": 68.45,
-        "sma_50": 70.22,
-        "ema_100": 67.09,
-        "sma_100": 67.46,
-        "ema_200": 62.99,
-        "sma_200": 61.33,
-        "ichimoku_base": 68.51,
-        "vwma_20": 67.74,
-        "hull_9": 63.53
+        "ema_10": 64.49,
+        "sma_10": 64.75,
+        "ema_20": 66.15,
+        "sma_20": 66.3,
+        "ema_30": 67.19,
+        "sma_30": 68.16,
+        "ema_50": 68,
+        "sma_50": 69.98,
+        "ema_100": 66.92,
+        "sma_100": 67.55,
+        "ema_200": 62.98,
+        "sma_200": 61.43,
+        "ichimoku_base": 68.32,
+        "vwma_20": 66.39,
+        "hull_9": 61.83
       },
       "url": "https://in.tradingview.com/symbols/NSE-PASUPTAC/technicals/",
-      "scraped_at": "2026-12-14T19:52:00.240Z"
+      "scraped_at": "2026-12-16T13:40:09.688Z"
     },
     "PATELRMART": {
       "summary": {
@@ -25530,73 +25530,73 @@
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 41.9,
-        "stoch_k": 10.33,
-        "cci_20": 110.43,
-        "adx_14": 12.12,
-        "momentum_10": 16.3,
-        "macd_level": 5.15,
-        "stoch_rsi_fast": 13.07,
-        "williams_r": 93.58,
-        "ultimate_osc": 35.3
+        "rsi_14": 42.48,
+        "stoch_k": 10.96,
+        "cci_20": 109.32,
+        "adx_14": 10.94,
+        "momentum_10": 17.95,
+        "macd_level": 5.88,
+        "stoch_rsi_fast": 14.79,
+        "williams_r": 87.87,
+        "ultimate_osc": 47.53
       },
       "moving_averages": {
-        "ema_10": 355.57,
-        "sma_10": 356.53,
-        "ema_20": 360.87,
-        "sma_20": 366.58,
-        "ema_30": 362.71,
-        "sma_30": 365.45,
-        "ema_50": 361.23,
-        "sma_50": 367.36,
-        "ema_100": 349.49,
-        "sma_100": 345.86,
-        "ema_200": 339.2,
-        "sma_200": 318.54,
-        "ichimoku_base": 360,
-        "vwma_20": 375.5,
-        "hull_9": 343.55
+        "ema_10": 352.66,
+        "sma_10": 355.03,
+        "ema_20": 358.33,
+        "sma_20": 363.16,
+        "ema_30": 360.73,
+        "sma_30": 365.49,
+        "ema_50": 360.13,
+        "sma_50": 365.58,
+        "ema_100": 349.4,
+        "sma_100": 347.78,
+        "ema_200": 339.36,
+        "sma_200": 318.83,
+        "ichimoku_base": 369.05,
+        "vwma_20": 374.89,
+        "hull_9": 343.43
       },
       "url": "https://in.tradingview.com/symbols/NSE-PELATRO/technicals/",
-      "scraped_at": "2026-12-14T19:53:11.779Z"
+      "scraped_at": "2026-12-16T13:40:16.312Z"
     },
     "PENINLAND": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "buy_count": 4,
+        "sell_count": 1,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 35.24,
-        "stoch_k": 14.4,
-        "cci_20": 180.96,
-        "adx_14": 13.58,
-        "momentum_10": 0.99,
-        "macd_level": 0.17,
-        "stoch_rsi_fast": 0,
-        "williams_r": 86.25,
-        "ultimate_osc": 33.8
+        "rsi_14": 40.78,
+        "stoch_k": 19.2,
+        "cci_20": 124.97,
+        "adx_14": 12.41,
+        "momentum_10": 0.51,
+        "macd_level": 0.23,
+        "stoch_rsi_fast": 13.19,
+        "williams_r": 73.36,
+        "ultimate_osc": 35.5
       },
       "moving_averages": {
-        "ema_10": 13.95,
-        "sma_10": 14.05,
-        "ema_20": 14.11,
-        "sma_20": 14.29,
-        "ema_30": 14.2,
-        "sma_30": 14.28,
-        "ema_50": 14.41,
-        "sma_50": 14.16,
-        "ema_100": 15.1,
-        "sma_100": 15.06,
-        "ema_200": 17.33,
-        "sma_200": 15.97,
-        "ichimoku_base": 14.45,
-        "vwma_20": 14.45,
-        "hull_9": 13.56
+        "ema_10": 13.77,
+        "sma_10": 13.9,
+        "ema_20": 13.98,
+        "sma_20": 14.1,
+        "ema_30": 14.1,
+        "sma_30": 14.27,
+        "ema_50": 14.33,
+        "sma_50": 14.11,
+        "ema_100": 15.03,
+        "sma_100": 15,
+        "ema_200": 17.26,
+        "sma_200": 15.92,
+        "ichimoku_base": 14.43,
+        "vwma_20": 14.01,
+        "hull_9": 13.13
       },
       "url": "https://in.tradingview.com/symbols/NSE-PENINLAND/technicals/",
-      "scraped_at": "2026-12-14T19:53:18.155Z"
+      "scraped_at": "2026-12-16T13:40:22.651Z"
     },
     "PERMAGN": {
       "summary": {
@@ -25749,40 +25749,40 @@
     "PLASTIBLEN": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 1,
-        "neutral_count": 8
+        "buy_count": 0,
+        "sell_count": 2,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 41.49,
-        "stoch_k": 29.34,
-        "cci_20": 119.18,
-        "adx_14": 22.25,
-        "momentum_10": 3.07,
-        "macd_level": 1.66,
-        "stoch_rsi_fast": 51.69,
-        "williams_r": 79.15,
-        "ultimate_osc": 38.32
+        "rsi_14": 34.42,
+        "stoch_k": 14.44,
+        "cci_20": 235.02,
+        "adx_14": 24.28,
+        "momentum_10": 6.01,
+        "macd_level": 2.04,
+        "stoch_rsi_fast": 4.45,
+        "williams_r": 90.62,
+        "ultimate_osc": 36.16
       },
       "moving_averages": {
-        "ema_10": 167.62,
-        "sma_10": 167.48,
-        "ema_20": 168.63,
-        "sma_20": 168.55,
-        "ema_30": 170.08,
-        "sma_30": 169.23,
-        "ema_50": 173.08,
-        "sma_50": 173.84,
-        "ema_100": 176.23,
-        "sma_100": 182.55,
-        "ema_200": 176.83,
-        "sma_200": 171.97,
-        "ichimoku_base": 171.6,
-        "vwma_20": 168.14,
-        "hull_9": 167.29
+        "ema_10": 166.26,
+        "sma_10": 166.64,
+        "ema_20": 167.71,
+        "sma_20": 167.89,
+        "ema_30": 169.27,
+        "sma_30": 169.3,
+        "ema_50": 172.36,
+        "sma_50": 172.56,
+        "ema_100": 175.73,
+        "sma_100": 181.98,
+        "ema_200": 176.57,
+        "sma_200": 172.1,
+        "ichimoku_base": 170.1,
+        "vwma_20": 167.34,
+        "hull_9": 164.48
       },
       "url": "https://in.tradingview.com/symbols/NSE-PLASTIBLEN/technicals/",
-      "scraped_at": "2026-12-14T19:54:16.753Z"
+      "scraped_at": "2026-12-16T13:40:28.975Z"
     },
     "PLATIND": {
       "summary": {
@@ -26723,40 +26723,40 @@
     "PURPLEUTED": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 2,
+        "buy_count": 2,
+        "sell_count": 1,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 29.08,
-        "stoch_k": 12.13,
-        "cci_20": 131.72,
-        "adx_14": 42.11,
-        "momentum_10": 70.9,
-        "macd_level": 24.79,
-        "stoch_rsi_fast": 24.27,
-        "williams_r": 89.27,
-        "ultimate_osc": 44.28
+        "rsi_14": 37.44,
+        "stoch_k": 16.43,
+        "cci_20": 98.25,
+        "adx_14": 43.75,
+        "momentum_10": 30.75,
+        "macd_level": 25.11,
+        "stoch_rsi_fast": 24.66,
+        "williams_r": 68.76,
+        "ultimate_osc": 50.25
       },
       "moving_averages": {
-        "ema_10": 340.75,
-        "sma_10": 340.18,
-        "ema_20": 360.8,
-        "sma_20": 363.47,
-        "ema_30": 375.1,
-        "sma_30": 386,
-        "ema_50": 390.83,
-        "sma_50": 410.71,
-        "ema_100": 398.56,
-        "sma_100": 402.78,
-        "ema_200": 388.45,
-        "sma_200": 376.14,
-        "ichimoku_base": 383.55,
-        "vwma_20": 363.89,
-        "hull_9": 324.05
+        "ema_10": 333.1,
+        "sma_10": 331.6,
+        "ema_20": 352.87,
+        "sma_20": 354.95,
+        "ema_30": 367.84,
+        "sma_30": 380.52,
+        "ema_50": 385.14,
+        "sma_50": 404.93,
+        "ema_100": 395.35,
+        "sma_100": 402.03,
+        "ema_200": 387.03,
+        "sma_200": 375.97,
+        "ichimoku_base": 380,
+        "vwma_20": 354.87,
+        "hull_9": 309.62
       },
       "url": "https://in.tradingview.com/symbols/NSE-PURPLEUTED/technicals/",
-      "scraped_at": "2026-12-14T20:00:53.447Z"
+      "scraped_at": "2026-12-16T13:40:35.343Z"
     },
     "PUSHPA": {
       "summary": {
@@ -26875,40 +26875,40 @@
     "PYRAMID": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
-        "neutral_count": 8
+        "buy_count": 4,
+        "sell_count": 1,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 39.38,
-        "stoch_k": 16.17,
-        "cci_20": 195.29,
-        "adx_14": 11.06,
-        "momentum_10": 4.37,
-        "macd_level": 1.09,
-        "stoch_rsi_fast": 4.65,
-        "williams_r": 89.84,
-        "ultimate_osc": 39.29
+        "rsi_14": 41.52,
+        "stoch_k": 14.44,
+        "cci_20": 185.37,
+        "adx_14": 13.5,
+        "momentum_10": 4.2,
+        "macd_level": 1.52,
+        "stoch_rsi_fast": 9.87,
+        "williams_r": 76.46,
+        "ultimate_osc": 37.06
       },
       "moving_averages": {
-        "ema_10": 146.49,
-        "sma_10": 147.03,
-        "ema_20": 147.39,
-        "sma_20": 147.7,
-        "ema_30": 148.12,
-        "sma_30": 148.37,
-        "ema_50": 149.88,
-        "sma_50": 148.9,
-        "ema_100": 153.71,
-        "sma_100": 156.6,
-        "ema_200": 157.38,
-        "sma_200": 158.51,
-        "ichimoku_base": 149,
-        "vwma_20": 148.13,
-        "hull_9": 144.19
+        "ema_10": 145.2,
+        "sma_10": 146.17,
+        "ema_20": 146.51,
+        "sma_20": 146.83,
+        "ema_30": 147.42,
+        "sma_30": 148.02,
+        "ema_50": 149.32,
+        "sma_50": 148.36,
+        "ema_100": 153.27,
+        "sma_100": 156.21,
+        "ema_200": 157.09,
+        "sma_200": 158.42,
+        "ichimoku_base": 148.22,
+        "vwma_20": 146.92,
+        "hull_9": 141.35
       },
       "url": "https://in.tradingview.com/symbols/NSE-PYRAMID/technicals/",
-      "scraped_at": "2026-12-14T20:01:52.473Z"
+      "scraped_at": "2026-12-16T13:40:41.745Z"
     },
     "QLINE": {
       "summary": {
@@ -27137,78 +27137,78 @@
     "RADIANTCMS": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 2,
-        "neutral_count": 8
+        "buy_count": 3,
+        "sell_count": 1,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 36.9,
-        "stoch_k": 13.24,
-        "cci_20": 154.75,
-        "adx_14": 12.72,
-        "momentum_10": 1.4,
-        "macd_level": 0.53,
-        "stoch_rsi_fast": 8.82,
-        "williams_r": 93.57,
-        "ultimate_osc": 42.97
+        "rsi_14": 36.65,
+        "stoch_k": 5.71,
+        "cci_20": 143.78,
+        "adx_14": 13.78,
+        "momentum_10": 1.61,
+        "macd_level": 0.59,
+        "stoch_rsi_fast": 3.42,
+        "williams_r": 90.07,
+        "ultimate_osc": 38.34
       },
       "moving_averages": {
-        "ema_10": 31.84,
-        "sma_10": 31.95,
-        "ema_20": 32.26,
-        "sma_20": 32.37,
-        "ema_30": 32.6,
-        "sma_30": 32.78,
-        "ema_50": 33.29,
-        "sma_50": 32.99,
-        "ema_100": 34.93,
-        "sma_100": 35.18,
-        "ema_200": 38.46,
-        "sma_200": 37.18,
-        "ichimoku_base": 33.37,
-        "vwma_20": 32.29,
-        "hull_9": 31.19
+        "ema_10": 31.56,
+        "sma_10": 31.61,
+        "ema_20": 32.03,
+        "sma_20": 32.15,
+        "ema_30": 32.4,
+        "sma_30": 32.72,
+        "ema_50": 33.11,
+        "sma_50": 32.81,
+        "ema_100": 34.78,
+        "sma_100": 35.05,
+        "ema_200": 38.31,
+        "sma_200": 37.11,
+        "ichimoku_base": 33.26,
+        "vwma_20": 32.05,
+        "hull_9": 30.86
       },
       "url": "https://in.tradingview.com/symbols/NSE-RADIANTCMS/technicals/",
-      "scraped_at": "2026-12-14T20:03:10.358Z"
+      "scraped_at": "2026-12-16T13:40:48.133Z"
     },
     "RAJOOENG": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "buy_count": 0,
+        "sell_count": 3,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 54.02,
-        "stoch_k": 58.72,
-        "cci_20": 74.41,
-        "adx_14": 16.43,
-        "momentum_10": 1.23,
-        "macd_level": 0.14,
-        "stoch_rsi_fast": 60.28,
-        "williams_r": 37.25,
-        "ultimate_osc": 53.68
+        "rsi_14": 46.26,
+        "stoch_k": 48.01,
+        "cci_20": 45.84,
+        "adx_14": 14.89,
+        "momentum_10": 2.2,
+        "macd_level": 0.03,
+        "stoch_rsi_fast": 30.22,
+        "williams_r": 64.77,
+        "ultimate_osc": 50.09
       },
       "moving_averages": {
-        "ema_10": 55.92,
-        "sma_10": 55.99,
-        "ema_20": 55.78,
-        "sma_20": 55.67,
-        "ema_30": 55.7,
-        "sma_30": 55.7,
-        "ema_50": 55.47,
-        "sma_50": 56.24,
-        "ema_100": 55.45,
-        "sma_100": 54.21,
-        "ema_200": 60.28,
-        "sma_200": 55.63,
+        "ema_10": 55.69,
+        "sma_10": 55.71,
+        "ema_20": 55.68,
+        "sma_20": 55.55,
+        "ema_30": 55.65,
+        "sma_30": 55.76,
+        "ema_50": 55.46,
+        "sma_50": 56.29,
+        "ema_100": 55.44,
+        "sma_100": 54.2,
+        "ema_200": 60.18,
+        "sma_200": 55.55,
         "ichimoku_base": 55.78,
-        "vwma_20": 55.8,
-        "hull_9": 56.13
+        "vwma_20": 55.74,
+        "hull_9": 55.81
       },
       "url": "https://in.tradingview.com/symbols/NSE-RAJOOENG/technicals/",
-      "scraped_at": "2026-12-14T20:03:29.640Z"
+      "scraped_at": "2026-12-16T13:40:54.495Z"
     },
     "RAJPALAYAM": {
       "summary": {
@@ -28312,31 +28312,31 @@
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 47.51,
-        "stoch_k": 55.47,
-        "cci_20": 19.22,
-        "adx_14": 10.49,
-        "momentum_10": 2.99,
-        "macd_level": 1.51,
-        "stoch_rsi_fast": 90.85,
-        "williams_r": 53.52,
-        "ultimate_osc": 51.64
+        "rsi_14": 51.65,
+        "stoch_k": 55.15,
+        "cci_20": 61.18,
+        "adx_14": 13.36,
+        "momentum_10": 5.33,
+        "macd_level": 0.46,
+        "stoch_rsi_fast": 85.71,
+        "williams_r": 45.2,
+        "ultimate_osc": 54.49
       },
       "moving_averages": {
-        "ema_10": 121.08,
-        "sma_10": 119.07,
-        "ema_20": 121.85,
-        "sma_20": 121.74,
-        "ema_30": 123.18,
-        "sma_30": 123.63,
-        "ema_50": 125.92,
-        "sma_50": 125.72,
-        "ichimoku_base": 121.31,
-        "vwma_20": 121.08,
-        "hull_9": 126.49
+        "ema_10": 123.06,
+        "sma_10": 120.54,
+        "ema_20": 122.81,
+        "sma_20": 121.31,
+        "ema_30": 123.68,
+        "sma_30": 123.42,
+        "ema_50": 126.02,
+        "sma_50": 125.84,
+        "ichimoku_base": 123.36,
+        "vwma_20": 121.72,
+        "hull_9": 126.69
       },
       "url": "https://in.tradingview.com/symbols/NSE-RRECL/technicals/",
-      "scraped_at": "2026-12-14T20:11:12.532Z"
+      "scraped_at": "2026-12-16T13:41:00.811Z"
     },
     "RRIL": {
       "summary": {
@@ -28639,40 +28639,40 @@
     "RUSHIL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 1,
-        "neutral_count": 8
+        "buy_count": 0,
+        "sell_count": 2,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 48.8,
-        "stoch_k": 13.06,
-        "cci_20": 71.1,
-        "adx_14": 22.94,
-        "momentum_10": 0.15,
-        "macd_level": 0.26,
-        "stoch_rsi_fast": 5.09,
-        "williams_r": 80,
-        "ultimate_osc": 37.92
+        "rsi_14": 51.8,
+        "stoch_k": 27.82,
+        "cci_20": 47.04,
+        "adx_14": 20.58,
+        "momentum_10": 1.35,
+        "macd_level": 0.23,
+        "stoch_rsi_fast": 26.86,
+        "williams_r": 71.14,
+        "ultimate_osc": 42.05
       },
       "moving_averages": {
-        "ema_10": 19.96,
-        "sma_10": 20.32,
-        "ema_20": 19.96,
-        "sma_20": 20.56,
-        "ema_30": 19.6,
-        "sma_30": 20.17,
-        "ema_50": 18.9,
-        "sma_50": 18.2,
-        "ema_100": 18.05,
-        "sma_100": 17.5,
-        "ema_200": 18.37,
-        "sma_200": 16.83,
+        "ema_10": 19.99,
+        "sma_10": 20.15,
+        "ema_20": 19.97,
+        "sma_20": 20.4,
+        "ema_30": 19.66,
+        "sma_30": 20.43,
+        "ema_50": 18.99,
+        "sma_50": 18.37,
+        "ema_100": 18.13,
+        "sma_100": 17.55,
+        "ema_200": 18.4,
+        "sma_200": 16.84,
         "ichimoku_base": 20.88,
-        "vwma_20": 21,
-        "hull_9": 18.84
+        "vwma_20": 20.76,
+        "hull_9": 19.57
       },
       "url": "https://in.tradingview.com/symbols/NSE-RUSHIL/technicals/",
-      "scraped_at": "2026-12-14T20:12:52.049Z"
+      "scraped_at": "2026-12-16T13:41:07.191Z"
     },
     "RVHL": {
       "summary": {
@@ -28834,73 +28834,73 @@
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 61.36,
-        "stoch_k": 75.36,
-        "cci_20": 75.24,
-        "adx_14": 29.19,
-        "momentum_10": 55.25,
-        "macd_level": 16.02,
-        "stoch_rsi_fast": 77.59,
-        "williams_r": 19.91,
-        "ultimate_osc": 44.39
+        "rsi_14": 51.91,
+        "stoch_k": 74.67,
+        "cci_20": 35.87,
+        "adx_14": 29.09,
+        "momentum_10": 23.3,
+        "macd_level": 15.02,
+        "stoch_rsi_fast": 71.85,
+        "williams_r": 41.37,
+        "ultimate_osc": 42.29
       },
       "moving_averages": {
-        "ema_10": 448.18,
-        "sma_10": 457.4,
-        "ema_20": 431.61,
-        "sma_20": 414.47,
-        "ema_30": 426.64,
-        "sma_30": 406.43,
-        "ema_50": 427.31,
-        "sma_50": 425.12,
-        "ema_100": 424.79,
-        "sma_100": 446.06,
-        "ema_200": 395.37,
-        "sma_200": 399.42,
+        "ema_10": 449.89,
+        "sma_10": 460.18,
+        "ema_20": 435.71,
+        "sma_20": 422.72,
+        "ema_30": 430.12,
+        "sma_30": 410.58,
+        "ema_50": 429.42,
+        "sma_50": 423.33,
+        "ema_100": 425.97,
+        "sma_100": 446.62,
+        "ema_200": 396.55,
+        "sma_200": 400.23,
         "ichimoku_base": 419.98,
-        "vwma_20": 408.42,
-        "hull_9": 456.78
+        "vwma_20": 416.71,
+        "hull_9": 457.3
       },
       "url": "https://in.tradingview.com/symbols/NSE-SACHEEROME/technicals/",
-      "scraped_at": "2026-12-14T20:13:24.080Z"
+      "scraped_at": "2026-12-16T13:41:13.783Z"
     },
     "SADHNANIQ": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "buy_count": 1,
+        "sell_count": 2,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 61.29,
-        "stoch_k": 68.54,
-        "cci_20": 127.87,
-        "adx_14": 17.88,
-        "momentum_10": 0.23,
-        "macd_level": 0.03,
-        "stoch_rsi_fast": 91.67,
-        "williams_r": 18.87,
-        "ultimate_osc": 47.62
+        "rsi_14": 50.73,
+        "stoch_k": 65.93,
+        "cci_20": 120.3,
+        "adx_14": 21.61,
+        "momentum_10": 0.02,
+        "macd_level": 0.05,
+        "stoch_rsi_fast": 74.06,
+        "williams_r": 66.67,
+        "ultimate_osc": 44.45
       },
       "moving_averages": {
-        "ema_10": 2.49,
-        "sma_10": 2.47,
-        "ema_20": 2.46,
+        "ema_10": 2.53,
+        "sma_10": 2.51,
+        "ema_20": 2.49,
         "sma_20": 2.46,
-        "ema_30": 2.45,
-        "sma_30": 2.43,
-        "ema_50": 2.47,
-        "sma_50": 2.39,
-        "ema_100": 2.5,
+        "ema_30": 2.47,
+        "sma_30": 2.45,
+        "ema_50": 2.48,
+        "sma_50": 2.4,
+        "ema_100": 2.51,
         "sma_100": 2.62,
         "ema_200": 2.61,
-        "sma_200": 2.44,
-        "ichimoku_base": 2.5,
-        "vwma_20": 2.49,
-        "hull_9": 2.59
+        "sma_200": 2.45,
+        "ichimoku_base": 2.54,
+        "vwma_20": 2.53,
+        "hull_9": 2.68
       },
       "url": "https://in.tradingview.com/symbols/NSE-SADHNANIQ/technicals/",
-      "scraped_at": "2026-12-14T20:13:30.524Z"
+      "scraped_at": "2026-12-16T13:41:20.235Z"
     },
     "SAFEENTP": {
       "summary": {
@@ -29883,40 +29883,40 @@
     "SDBL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 2,
-        "neutral_count": 9
+        "buy_count": 4,
+        "sell_count": 1,
+        "neutral_count": 6
       },
       "oscillators": {
-        "rsi_14": 38.71,
-        "stoch_k": 10.99,
-        "cci_20": 99.66,
-        "adx_14": 12.68,
-        "momentum_10": 3.02,
-        "macd_level": 0.71,
-        "stoch_rsi_fast": 8.37,
-        "williams_r": 92.2,
-        "ultimate_osc": 31.81
+        "rsi_14": 37.64,
+        "stoch_k": 14.33,
+        "cci_20": 125.3,
+        "adx_14": 13.96,
+        "momentum_10": 3.19,
+        "macd_level": 1.01,
+        "stoch_rsi_fast": 12.12,
+        "williams_r": 73.9,
+        "ultimate_osc": 33.42
       },
       "moving_averages": {
-        "ema_10": 72.08,
-        "sma_10": 72.05,
-        "ema_20": 72.83,
-        "sma_20": 73.68,
-        "ema_30": 73.06,
-        "sma_30": 73.91,
-        "ema_50": 73.13,
-        "sma_50": 73.19,
-        "ema_100": 73.98,
-        "sma_100": 72.77,
-        "ema_200": 79.84,
-        "sma_200": 75.34,
-        "ichimoku_base": 74.8,
-        "vwma_20": 74.54,
-        "hull_9": 71.23
+        "ema_10": 71.21,
+        "sma_10": 71.19,
+        "ema_20": 72.21,
+        "sma_20": 72.94,
+        "ema_30": 72.61,
+        "sma_30": 73.7,
+        "ema_50": 72.84,
+        "sma_50": 73,
+        "ema_100": 73.8,
+        "sma_100": 72.68,
+        "ema_200": 79.63,
+        "sma_200": 75.22,
+        "ichimoku_base": 73.59,
+        "vwma_20": 72.28,
+        "hull_9": 69.68
       },
       "url": "https://in.tradingview.com/symbols/NSE-SDBL/technicals/",
-      "scraped_at": "2026-12-14T20:19:05.763Z"
+      "scraped_at": "2026-12-16T13:41:26.616Z"
     },
     "SEJALLTD": {
       "summary": {
@@ -30145,40 +30145,40 @@
     "SGIL": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 3,
-        "sell_count": 0,
-        "neutral_count": 8
+        "buy_count": 2,
+        "sell_count": 2,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 55.79,
-        "stoch_k": 81.81,
-        "cci_20": 140.45,
-        "adx_14": 13.62,
-        "momentum_10": 27.45,
-        "macd_level": 2.62,
-        "stoch_rsi_fast": 98.81,
-        "williams_r": 10.1,
-        "ultimate_osc": 51.53
+        "rsi_14": 57.27,
+        "stoch_k": 86.85,
+        "cci_20": 184.3,
+        "adx_14": 15.66,
+        "momentum_10": 42.6,
+        "macd_level": 1.42,
+        "stoch_rsi_fast": 95.46,
+        "williams_r": 21.46,
+        "ultimate_osc": 49.19
       },
       "moving_averages": {
-        "ema_10": 544.41,
-        "sma_10": 538.56,
-        "ema_20": 543.86,
-        "sma_20": 539.18,
-        "ema_30": 548.01,
-        "sma_30": 542.02,
-        "ema_50": 556.9,
-        "sma_50": 560.67,
-        "ema_100": 565.68,
-        "sma_100": 579.54,
-        "ema_200": 559.94,
-        "sma_200": 560.5,
-        "ichimoku_base": 543.85,
-        "vwma_20": 541.39,
-        "hull_9": 559.71
+        "ema_10": 552.7,
+        "sma_10": 547.01,
+        "ema_20": 548.54,
+        "sma_20": 541.36,
+        "ema_30": 550.71,
+        "sma_30": 544.52,
+        "ema_50": 557.88,
+        "sma_50": 559.13,
+        "ema_100": 565.84,
+        "sma_100": 579.13,
+        "ema_200": 560.13,
+        "sma_200": 561.07,
+        "ichimoku_base": 545.85,
+        "vwma_20": 544.22,
+        "hull_9": 571.69
       },
       "url": "https://in.tradingview.com/symbols/NSE-SGIL/technicals/",
-      "scraped_at": "2026-12-14T20:21:18.419Z"
+      "scraped_at": "2026-12-16T13:41:33.056Z"
     },
     "SGRL": {
       "summary": {
@@ -30408,39 +30408,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "sell_count": 2,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 33.62,
-        "stoch_k": 28.09,
-        "cci_20": 81.8,
-        "adx_14": 35.24,
-        "momentum_10": 3.56,
-        "macd_level": 17.8,
-        "stoch_rsi_fast": 66.64,
-        "williams_r": 83.9,
-        "ultimate_osc": 34.5
+        "rsi_14": 31.75,
+        "stoch_k": 9.99,
+        "cci_20": 116.63,
+        "adx_14": 35.46,
+        "momentum_10": 7.79,
+        "macd_level": 17.28,
+        "stoch_rsi_fast": 35.88,
+        "williams_r": 96.78,
+        "ultimate_osc": 24.64
       },
       "moving_averages": {
-        "ema_10": 219.34,
-        "sma_10": 218.23,
-        "ema_20": 231.11,
-        "sma_20": 224.41,
-        "ema_30": 243.55,
-        "sma_30": 242.22,
-        "ema_50": 257.54,
-        "sma_50": 289.33,
-        "ema_100": 260.49,
+        "ema_10": 215.24,
+        "sma_10": 216.46,
+        "ema_20": 226.74,
+        "sma_20": 219.36,
+        "ema_30": 238.99,
+        "sma_30": 236.04,
+        "ema_50": 253.66,
+        "sma_50": 285.21,
+        "ema_100": 258.4,
         "sma_100": 268.8,
-        "ema_200": 248.98,
-        "sma_200": 238.12,
-        "ichimoku_base": 244.53,
-        "vwma_20": 224.69,
-        "hull_9": 215.81
+        "ema_200": 248.16,
+        "sma_200": 238.04,
+        "ichimoku_base": 243.7,
+        "vwma_20": 221.55,
+        "hull_9": 205.29
       },
       "url": "https://in.tradingview.com/symbols/NSE-SHANTIGOLD/technicals/",
-      "scraped_at": "2026-12-14T20:23:04.291Z"
+      "scraped_at": "2026-12-16T13:41:45.932Z"
     },
     "SHARDUL": {
       "summary": {
@@ -30741,40 +30741,40 @@
     "SHIVAMAUTO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "buy_count": 2,
+        "sell_count": 1,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 29.1,
-        "stoch_k": 2.84,
-        "cci_20": 138.69,
-        "adx_14": 12.35,
-        "momentum_10": 1.9,
-        "macd_level": 0.59,
-        "stoch_rsi_fast": 2.2,
-        "williams_r": 96.98,
-        "ultimate_osc": 32.49
+        "rsi_14": 34.98,
+        "stoch_k": 9.84,
+        "cci_20": 111.68,
+        "adx_14": 13.02,
+        "momentum_10": 0.8,
+        "macd_level": 0.6,
+        "stoch_rsi_fast": 20.32,
+        "williams_r": 82.9,
+        "ultimate_osc": 38.89
       },
       "moving_averages": {
-        "ema_10": 11.88,
-        "sma_10": 11.88,
-        "ema_20": 12.36,
-        "sma_20": 12.44,
-        "ema_30": 12.71,
-        "sma_30": 12.83,
-        "ema_50": 13.18,
-        "sma_50": 13.57,
-        "ema_100": 13.85,
-        "sma_100": 13.96,
-        "ema_200": 15.33,
-        "sma_200": 14.46,
-        "ichimoku_base": 13.05,
-        "vwma_20": 12.63,
-        "hull_9": 11.48
+        "ema_10": 11.71,
+        "sma_10": 11.65,
+        "ema_20": 12.17,
+        "sma_20": 12.25,
+        "ema_30": 12.54,
+        "sma_30": 12.71,
+        "ema_50": 13.04,
+        "sma_50": 13.46,
+        "ema_100": 13.75,
+        "sma_100": 13.91,
+        "ema_200": 15.25,
+        "sma_200": 14.4,
+        "ichimoku_base": 12.79,
+        "vwma_20": 12.31,
+        "hull_9": 11.15
       },
       "url": "https://in.tradingview.com/symbols/NSE-SHIVAMAUTO/technicals/",
-      "scraped_at": "2026-12-14T20:24:08.523Z"
+      "scraped_at": "2026-12-16T13:41:52.332Z"
     },
     "SHIVASHRIT": {
       "summary": {
@@ -31867,40 +31867,40 @@
     "SNOWMAN": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 1,
+        "buy_count": 0,
+        "sell_count": 2,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 48.66,
-        "stoch_k": 53.86,
-        "cci_20": 39.2,
-        "adx_14": 23.55,
-        "momentum_10": 0.03,
-        "macd_level": 0.23,
-        "stoch_rsi_fast": 57.1,
-        "williams_r": 52.01,
-        "ultimate_osc": 37.36
+        "rsi_14": 43.78,
+        "stoch_k": 44.1,
+        "cci_20": 29.17,
+        "adx_14": 21.25,
+        "momentum_10": 0.7,
+        "macd_level": 0.09,
+        "stoch_rsi_fast": 33.64,
+        "williams_r": 63.1,
+        "ultimate_osc": 35.11
       },
       "moving_averages": {
-        "ema_10": 34.59,
-        "sma_10": 34.88,
-        "ema_20": 34.37,
-        "sma_20": 34.12,
-        "ema_30": 34.3,
-        "sma_30": 34.03,
-        "ema_50": 34.46,
-        "sma_50": 34.06,
-        "ema_100": 35.3,
-        "sma_100": 35.48,
-        "ema_200": 37.56,
-        "sma_200": 36.72,
+        "ema_10": 34.34,
+        "sma_10": 34.74,
+        "ema_20": 34.28,
+        "sma_20": 34.13,
+        "ema_30": 34.25,
+        "sma_30": 34.07,
+        "ema_50": 34.42,
+        "sma_50": 34.05,
+        "ema_100": 35.24,
+        "sma_100": 35.43,
+        "ema_200": 37.49,
+        "sma_200": 36.66,
         "ichimoku_base": 34.27,
-        "vwma_20": 34.23,
-        "hull_9": 34.45
+        "vwma_20": 34.25,
+        "hull_9": 33.72
       },
       "url": "https://in.tradingview.com/symbols/NSE-SNOWMAN/technicals/",
-      "scraped_at": "2026-12-14T20:31:30.966Z"
+      "scraped_at": "2026-12-16T13:41:58.730Z"
     },
     "SOFTTECH": {
       "summary": {
@@ -33490,78 +33490,78 @@
     "SURAJEST": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
+        "buy_count": 1,
         "sell_count": 2,
-        "neutral_count": 9
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 34.35,
-        "stoch_k": 11.88,
-        "cci_20": 191.4,
-        "adx_14": 9.65,
-        "momentum_10": 9.54,
-        "macd_level": 3.06,
-        "stoch_rsi_fast": 15.19,
-        "williams_r": 91.01,
-        "ultimate_osc": 35.82
+        "rsi_14": 33.05,
+        "stoch_k": 5.83,
+        "cci_20": 194.13,
+        "adx_14": 10.56,
+        "momentum_10": 13.01,
+        "macd_level": 3.73,
+        "stoch_rsi_fast": 0,
+        "williams_r": 97.19,
+        "ultimate_osc": 32.75
       },
       "moving_averages": {
-        "ema_10": 178.11,
-        "sma_10": 179.15,
-        "ema_20": 180.55,
-        "sma_20": 180.98,
-        "ema_30": 182.48,
-        "sma_30": 183.54,
-        "ema_50": 185.58,
-        "sma_50": 187.06,
-        "ema_100": 191.81,
-        "sma_100": 192.2,
-        "ema_200": 208.41,
-        "sma_200": 200.87,
+        "ema_10": 175.7,
+        "sma_10": 176.74,
+        "ema_20": 178.79,
+        "sma_20": 179.2,
+        "ema_30": 181.02,
+        "sma_30": 182.66,
+        "ema_50": 184.44,
+        "sma_50": 185.73,
+        "ema_100": 190.99,
+        "sma_100": 191.73,
+        "ema_200": 207.66,
+        "sma_200": 200.42,
         "ichimoku_base": 183.19,
-        "vwma_20": 182.17,
-        "hull_9": 174.6
+        "vwma_20": 179.11,
+        "hull_9": 170.04
       },
       "url": "https://in.tradingview.com/symbols/NSE-SURAJEST/technicals/",
-      "scraped_at": "2026-12-14T20:40:08.536Z"
+      "scraped_at": "2026-12-16T13:43:12.903Z"
     },
     "SURAJLTD": {
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "sell_count": 2,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 42.16,
-        "stoch_k": 25.51,
-        "cci_20": 118.26,
-        "adx_14": 6.68,
-        "momentum_10": 3.79,
-        "macd_level": 2.54,
-        "stoch_rsi_fast": 41.97,
-        "williams_r": 93.33,
-        "ultimate_osc": 34.05
+        "rsi_14": 48.75,
+        "stoch_k": 19.75,
+        "cci_20": 9.05,
+        "adx_14": 6.6,
+        "momentum_10": 0.32,
+        "macd_level": 1.98,
+        "stoch_rsi_fast": 59.34,
+        "williams_r": 73.5,
+        "ultimate_osc": 35.8
       },
       "moving_averages": {
-        "ema_10": 190.22,
-        "sma_10": 190.16,
-        "ema_20": 192.15,
-        "sma_20": 191.78,
-        "ema_30": 193.77,
-        "sma_30": 194.51,
-        "ema_50": 196.59,
-        "sma_50": 196.88,
-        "ema_100": 203.92,
-        "sma_100": 203.24,
-        "ema_200": 222.05,
-        "sma_200": 218.4,
-        "ichimoku_base": 197.52,
-        "vwma_20": 191.09,
-        "hull_9": 188.75
+        "ema_10": 190.83,
+        "sma_10": 190.63,
+        "ema_20": 192.13,
+        "sma_20": 190.97,
+        "ema_30": 193.55,
+        "sma_30": 194.11,
+        "ema_50": 196.24,
+        "sma_50": 196.86,
+        "ema_100": 203.46,
+        "sma_100": 202.51,
+        "ema_200": 221.45,
+        "sma_200": 218.07,
+        "ichimoku_base": 195,
+        "vwma_20": 191.06,
+        "hull_9": 190.32
       },
       "url": "https://in.tradingview.com/symbols/NSE-SURAJLTD/technicals/",
-      "scraped_at": "2026-12-14T20:40:14.917Z"
+      "scraped_at": "2026-12-16T13:43:19.247Z"
     },
     "SURAKSHA": {
       "summary": {
@@ -33938,40 +33938,40 @@
     "SYSTANGO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
+        "buy_count": 1,
         "sell_count": 1,
-        "neutral_count": 8
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 37.12,
-        "stoch_k": 61.58,
-        "cci_20": 81.4,
-        "adx_14": 33.49,
-        "momentum_10": 7.15,
-        "macd_level": 7.13,
-        "stoch_rsi_fast": 78.87,
-        "williams_r": 47,
-        "ultimate_osc": 41.04
+        "rsi_14": 34.58,
+        "stoch_k": 50.58,
+        "cci_20": 125.25,
+        "adx_14": 35.3,
+        "momentum_10": 2.6,
+        "macd_level": 7.39,
+        "stoch_rsi_fast": 54,
+        "williams_r": 55.18,
+        "ultimate_osc": 40.76
       },
       "moving_averages": {
-        "ema_10": 180.94,
-        "sma_10": 180.03,
-        "ema_20": 185.79,
-        "sma_20": 182.47,
-        "ema_30": 190.73,
-        "sma_30": 194.37,
-        "ema_50": 198.02,
-        "sma_50": 202.33,
-        "ema_100": 209.56,
-        "sma_100": 211.03,
-        "ema_200": 224.38,
-        "sma_200": 228.16,
+        "ema_10": 178.22,
+        "sma_10": 179.69,
+        "ema_20": 183.42,
+        "sma_20": 180.18,
+        "ema_30": 188.49,
+        "sma_30": 191.78,
+        "ema_50": 196.08,
+        "sma_50": 200.55,
+        "ema_100": 208.12,
+        "sma_100": 210.16,
+        "ema_200": 223.35,
+        "sma_200": 227.21,
         "ichimoku_base": 199.5,
-        "vwma_20": 181.95,
-        "hull_9": 180.79
+        "vwma_20": 179.56,
+        "hull_9": 172.48
       },
       "url": "https://in.tradingview.com/symbols/NSE-SYSTANGO/technicals/",
-      "scraped_at": "2026-12-14T20:42:53.569Z"
+      "scraped_at": "2026-12-16T13:43:25.658Z"
     },
     "SYSTMTXC": {
       "summary": {
@@ -35246,40 +35246,40 @@
     "TRANSWORLD": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 3,
-        "neutral_count": 8
+        "buy_count": 3,
+        "sell_count": 1,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 43.08,
-        "stoch_k": 32.54,
-        "cci_20": 109.93,
-        "adx_14": 11.46,
-        "momentum_10": 26.62,
-        "macd_level": 0.96,
-        "stoch_rsi_fast": 16.22,
-        "williams_r": 82.76,
-        "ultimate_osc": 45.77
+        "rsi_14": 43.12,
+        "stoch_k": 8.75,
+        "cci_20": 112.07,
+        "adx_14": 11.92,
+        "momentum_10": 10.47,
+        "macd_level": 2.59,
+        "stoch_rsi_fast": 3.81,
+        "williams_r": 91.84,
+        "ultimate_osc": 35.32
       },
       "moving_averages": {
-        "ema_10": 180.75,
-        "sma_10": 181.59,
-        "ema_20": 182.65,
-        "sma_20": 183.1,
-        "ema_30": 182.01,
-        "sma_30": 186.97,
-        "ema_50": 179.24,
-        "sma_50": 176.62,
-        "ema_100": 174.51,
-        "sma_100": 171.33,
-        "ema_200": 177.78,
-        "sma_200": 163.06,
-        "ichimoku_base": 206.86,
-        "vwma_20": 188.95,
-        "hull_9": 176.65
+        "ema_10": 176.84,
+        "sma_10": 178.44,
+        "ema_20": 180.16,
+        "sma_20": 180.01,
+        "ema_30": 180.37,
+        "sma_30": 187.86,
+        "ema_50": 178.44,
+        "sma_50": 177.1,
+        "ema_100": 174.29,
+        "sma_100": 171.49,
+        "ema_200": 177.61,
+        "sma_200": 163.3,
+        "ichimoku_base": 207.35,
+        "vwma_20": 181.59,
+        "hull_9": 166.56
       },
       "url": "https://in.tradingview.com/symbols/NSE-TRANSWORLD/technicals/",
-      "scraped_at": "2026-12-14T20:50:53.845Z"
+      "scraped_at": "2026-12-16T13:44:33.478Z"
     },
     "TREJHARA": {
       "summary": {
@@ -35690,40 +35690,40 @@
     "UDS": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
-        "sell_count": 3,
-        "neutral_count": 7
+        "buy_count": 3,
+        "sell_count": 0,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 54.16,
-        "stoch_k": 86.88,
-        "cci_20": 73.49,
-        "adx_14": 15.53,
-        "momentum_10": 6.97,
-        "macd_level": 4.05,
-        "stoch_rsi_fast": 83.58,
-        "williams_r": 25.21,
-        "ultimate_osc": 59.48
+        "rsi_14": 54.92,
+        "stoch_k": 73.23,
+        "cci_20": 92.04,
+        "adx_14": 14.69,
+        "momentum_10": 7.94,
+        "macd_level": 3.89,
+        "stoch_rsi_fast": 54.18,
+        "williams_r": 40.52,
+        "ultimate_osc": 51.65
       },
       "moving_averages": {
-        "ema_10": 221.91,
-        "sma_10": 222.22,
-        "ema_20": 218.48,
-        "sma_20": 217.84,
-        "ema_30": 216.3,
-        "sma_30": 213.88,
-        "ema_50": 213.59,
-        "sma_50": 212.19,
-        "ema_100": 207.9,
-        "sma_100": 211.2,
-        "ema_200": 204.43,
-        "sma_200": 189.32,
-        "ichimoku_base": 213,
-        "vwma_20": 218.71,
-        "hull_9": 226.79
+        "ema_10": 222.63,
+        "sma_10": 223.65,
+        "ema_20": 219.51,
+        "sma_20": 218.39,
+        "ema_30": 217.29,
+        "sma_30": 215.48,
+        "ema_50": 214.41,
+        "sma_50": 212.77,
+        "ema_100": 208.54,
+        "sma_100": 211.64,
+        "ema_200": 204.82,
+        "sma_200": 189.94,
+        "ichimoku_base": 214.1,
+        "vwma_20": 219.38,
+        "hull_9": 224.24
       },
       "url": "https://in.tradingview.com/symbols/NSE-UDS/technicals/",
-      "scraped_at": "2026-12-14T20:52:57.056Z"
+      "scraped_at": "2026-12-16T13:44:39.979Z"
     },
     "UFO": {
       "summary": {
@@ -35992,40 +35992,40 @@
     "UNIENTER": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
+        "buy_count": 1,
         "sell_count": 2,
-        "neutral_count": 9
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 54.32,
-        "stoch_k": 70.19,
-        "cci_20": 33.65,
-        "adx_14": 44.1,
-        "momentum_10": 4.86,
-        "macd_level": 4.14,
-        "stoch_rsi_fast": 19.97,
-        "williams_r": 47.56,
-        "ultimate_osc": 39.12
+        "rsi_14": 50.93,
+        "stoch_k": 31.19,
+        "cci_20": 18.41,
+        "adx_14": 38.1,
+        "momentum_10": 8.56,
+        "macd_level": 2.98,
+        "stoch_rsi_fast": 0.76,
+        "williams_r": 82.81,
+        "ultimate_osc": 30.9
       },
       "moving_averages": {
-        "ema_10": 107.78,
-        "sma_10": 109.37,
-        "ema_20": 104.84,
-        "sma_20": 104.56,
-        "ema_30": 102.18,
-        "sma_30": 100.83,
-        "ema_50": 99.12,
-        "sma_50": 94.93,
-        "ema_100": 98.15,
-        "sma_100": 94.57,
-        "ema_200": 104.06,
-        "sma_200": 99.34,
+        "ema_10": 106.29,
+        "sma_10": 107.69,
+        "ema_20": 104.55,
+        "sma_20": 105.25,
+        "ema_30": 102.31,
+        "sma_30": 101.87,
+        "ema_50": 99.44,
+        "sma_50": 95.6,
+        "ema_100": 98.35,
+        "sma_100": 94.66,
+        "ema_200": 104.04,
+        "sma_200": 99.29,
         "ichimoku_base": 103.04,
-        "vwma_20": 108.39,
-        "hull_9": 108.44
+        "vwma_20": 108.43,
+        "hull_9": 103.68
       },
       "url": "https://in.tradingview.com/symbols/NSE-UNIENTER/technicals/",
-      "scraped_at": "2026-12-14T20:54:28.088Z"
+      "scraped_at": "2026-12-16T13:44:46.323Z"
     },
     "UNITECH": {
       "summary": {
@@ -37275,39 +37275,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "sell_count": 2,
+        "neutral_count": 7
       },
       "oscillators": {
-        "rsi_14": 81.61,
-        "stoch_k": 85.99,
-        "cci_20": 259.72,
-        "adx_14": 28.29,
-        "momentum_10": 72.93,
-        "macd_level": 14.08,
-        "stoch_rsi_fast": 94.43,
-        "williams_r": 5.36,
-        "ultimate_osc": 66.36
+        "rsi_14": 79.6,
+        "stoch_k": 88.33,
+        "cci_20": 193.58,
+        "adx_14": 34.48,
+        "momentum_10": 87.69,
+        "macd_level": 19.4,
+        "stoch_rsi_fast": 91.13,
+        "williams_r": 12,
+        "ultimate_osc": 62.58
       },
       "moving_averages": {
-        "ema_10": 272.63,
-        "sma_10": 263.68,
-        "ema_20": 259.45,
-        "sma_20": 253.6,
-        "ema_30": 252.44,
-        "sma_30": 249.71,
-        "ema_50": 244.97,
-        "sma_50": 236.25,
-        "ema_100": 239.9,
-        "sma_100": 234.42,
-        "ema_200": 242.19,
-        "sma_200": 237.03,
-        "ichimoku_base": 275.89,
-        "vwma_20": 287.22,
-        "hull_9": 303.37
+        "ema_10": 288.43,
+        "sma_10": 279.19,
+        "ema_20": 270.41,
+        "sma_20": 260.77,
+        "ema_30": 260.83,
+        "sma_30": 255.27,
+        "ema_50": 250.7,
+        "sma_50": 240.45,
+        "ema_100": 243.01,
+        "sma_100": 235.94,
+        "ema_200": 243.72,
+        "sma_200": 238.04,
+        "ichimoku_base": 289,
+        "vwma_20": 304.74,
+        "hull_9": 327.27
       },
       "url": "https://in.tradingview.com/symbols/NSE-VINYLINDIA/technicals/",
-      "scraped_at": "2026-12-14T21:03:55.318Z"
+      "scraped_at": "2026-12-16T13:44:59.135Z"
     },
     "VIPULLTD": {
       "summary": {
@@ -37870,40 +37870,40 @@
     "WAAREEINDO": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 0,
+        "buy_count": 1,
+        "sell_count": 1,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 44.36,
-        "stoch_k": 38.28,
-        "cci_20": 73.89,
-        "adx_14": 11.93,
-        "momentum_10": 1.31,
-        "macd_level": 2.42,
-        "stoch_rsi_fast": 50.49,
-        "williams_r": 68.03,
-        "ultimate_osc": 40.97
+        "rsi_14": 40.44,
+        "stoch_k": 22.62,
+        "cci_20": 111.08,
+        "adx_14": 11.24,
+        "momentum_10": 3.72,
+        "macd_level": 2.73,
+        "stoch_rsi_fast": 30.07,
+        "williams_r": 90.4,
+        "ultimate_osc": 37.02
       },
       "moving_averages": {
-        "ema_10": 198.95,
-        "sma_10": 198.25,
-        "ema_20": 200.33,
-        "sma_20": 200.17,
-        "ema_30": 202.78,
-        "sma_30": 202.29,
-        "ema_50": 212.31,
-        "sma_50": 202.05,
-        "ema_100": 246.11,
-        "sma_100": 243.11,
-        "ema_200": 301.61,
-        "sma_200": 320.12,
+        "ema_10": 197.52,
+        "sma_10": 197.57,
+        "ema_20": 199.31,
+        "sma_20": 199.05,
+        "ema_30": 201.77,
+        "sma_30": 202.3,
+        "ema_50": 210.96,
+        "sma_50": 201.68,
+        "ema_100": 244.09,
+        "sma_100": 239.54,
+        "ema_200": 299.49,
+        "sma_200": 318.13,
         "ichimoku_base": 207.81,
-        "vwma_20": 200.64,
-        "hull_9": 199.66
+        "vwma_20": 199.69,
+        "hull_9": 195.01
       },
       "url": "https://in.tradingview.com/symbols/NSE-WAAREEINDO/technicals/",
-      "scraped_at": "2026-12-14T21:06:25.942Z"
+      "scraped_at": "2026-12-16T13:45:05.495Z"
     },
     "WALCHANNAG": {
       "summary": {
@@ -38510,36 +38510,36 @@
     "YOGI": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 2,
-        "sell_count": 1,
+        "buy_count": 1,
+        "sell_count": 2,
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 43.39,
-        "stoch_k": 29.14,
-        "cci_20": 108.34,
-        "adx_14": 18.79,
-        "momentum_10": 2.82,
-        "macd_level": 0.56,
-        "stoch_rsi_fast": 3.42,
-        "williams_r": 78.74,
-        "ultimate_osc": 55.09
+        "rsi_14": 41.1,
+        "stoch_k": 21.25,
+        "cci_20": 160.84,
+        "adx_14": 18.89,
+        "momentum_10": 11.98,
+        "macd_level": 1.2,
+        "stoch_rsi_fast": 12.29,
+        "williams_r": 94.68,
+        "ultimate_osc": 51.6
       },
       "moving_averages": {
-        "ema_10": 158.42,
-        "sma_10": 159.58,
-        "ema_20": 159.21,
-        "sma_20": 160.14,
-        "ema_30": 159.31,
-        "sma_30": 159.45,
-        "ema_50": 159.66,
-        "sma_50": 158.83,
+        "ema_10": 156.87,
+        "sma_10": 157.71,
+        "ema_20": 158.24,
+        "sma_20": 159.75,
+        "ema_30": 158.64,
+        "sma_30": 159.35,
+        "ema_50": 159.22,
+        "sma_50": 158.6,
         "ichimoku_base": 160.5,
-        "vwma_20": 157.87,
-        "hull_9": 155.17
+        "vwma_20": 157.13,
+        "hull_9": 152.6
       },
       "url": "https://in.tradingview.com/symbols/NSE-YOGI/technicals/",
-      "scraped_at": "2026-12-14T21:10:01.100Z"
+      "scraped_at": "2026-12-16T13:45:11.972Z"
     },
     "ZEELEARN": {
       "summary": {
@@ -38921,39 +38921,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 2,
-        "sell_count": 0,
-        "neutral_count": 9
+        "sell_count": 1,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 44.02,
-        "stoch_k": 21.98,
-        "cci_20": 42.74,
-        "adx_14": 19.95,
-        "momentum_10": 1.16,
-        "macd_level": 3.3,
-        "stoch_rsi_fast": 48.48,
-        "williams_r": 83.18,
-        "ultimate_osc": 38.88
+        "rsi_14": 45.88,
+        "stoch_k": 21.67,
+        "cci_20": 14.56,
+        "adx_14": 20.34,
+        "momentum_10": 10.26,
+        "macd_level": 2.82,
+        "stoch_rsi_fast": 44.16,
+        "williams_r": 82.11,
+        "ultimate_osc": 45.08
       },
       "moving_averages": {
-        "ema_10": 227.09,
-        "sma_10": 229.89,
-        "ema_20": 228.98,
-        "sma_20": 226.66,
-        "ema_30": 232.06,
-        "sma_30": 230.29,
-        "ema_50": 240.06,
-        "sma_50": 237.57,
-        "ema_100": 256.51,
-        "sma_100": 268.6,
-        "ema_200": 273.69,
-        "sma_200": 272.41,
+        "ema_10": 227.22,
+        "sma_10": 226.88,
+        "ema_20": 228.73,
+        "sma_20": 226.92,
+        "ema_30": 231.51,
+        "sma_30": 230.31,
+        "ema_50": 239.11,
+        "sma_50": 236.25,
+        "ema_100": 255.38,
+        "sma_100": 266.52,
+        "ema_200": 272.78,
+        "sma_200": 272.16,
         "ichimoku_base": 239.02,
-        "vwma_20": 242.46,
-        "hull_9": 225.3
+        "vwma_20": 243.09,
+        "hull_9": 226.55
       },
       "url": "https://in.tradingview.com/symbols/NSE-DENTA/technicals/",
-      "scraped_at": "2026-12-14T18:13:19.553Z"
+      "scraped_at": "2026-12-16T13:31:03.861Z"
     },
     "EMPIND": {
       "summary": {
@@ -40384,35 +40384,35 @@
         "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 35.76,
-        "stoch_k": 16.87,
-        "cci_20": 206.4,
-        "adx_14": 14.35,
-        "momentum_10": 9.54,
-        "macd_level": 1.78,
-        "stoch_rsi_fast": 1.43,
-        "williams_r": 86.75,
-        "ultimate_osc": 39.87
+        "rsi_14": 33.51,
+        "stoch_k": 15.69,
+        "cci_20": 186.75,
+        "adx_14": 17.73,
+        "momentum_10": 10.76,
+        "macd_level": 2.42,
+        "stoch_rsi_fast": 9.49,
+        "williams_r": 93.87,
+        "ultimate_osc": 40.91
       },
       "moving_averages": {
-        "ema_10": 135.08,
-        "sma_10": 135.68,
-        "ema_20": 136.74,
-        "sma_20": 137.94,
-        "ema_30": 137.63,
-        "sma_30": 138.24,
-        "ema_50": 138.41,
-        "sma_50": 139.54,
-        "ema_100": 136.42,
-        "sma_100": 140.74,
-        "ema_200": 131.45,
-        "sma_200": 124.39,
-        "ichimoku_base": 138.18,
-        "vwma_20": 138.33,
-        "hull_9": 132.02
+        "ema_10": 133.18,
+        "sma_10": 133.85,
+        "ema_20": 135.42,
+        "sma_20": 136.7,
+        "ema_30": 136.62,
+        "sma_30": 137.85,
+        "ema_50": 137.73,
+        "sma_50": 138.56,
+        "ema_100": 136.15,
+        "sma_100": 140.64,
+        "ema_200": 131.42,
+        "sma_200": 124.67,
+        "ichimoku_base": 137.05,
+        "vwma_20": 136.71,
+        "hull_9": 128.75
       },
       "url": "https://in.tradingview.com/symbols/NSE-SPECIALITY/technicals/",
-      "scraped_at": "2026-12-14T20:33:07.917Z"
+      "scraped_at": "2026-12-16T13:42:05.077Z"
     },
     "STERTOOLS": {
       "summary": {
@@ -40832,39 +40832,39 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 1,
-        "neutral_count": 9
+        "sell_count": 2,
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 33.56,
-        "stoch_k": 12.49,
-        "cci_20": 89.73,
-        "adx_14": 26.49,
-        "momentum_10": 5.09,
-        "macd_level": 8.93,
-        "stoch_rsi_fast": 58.74,
-        "williams_r": 95.07,
-        "ultimate_osc": 31.54
+        "rsi_14": 33.27,
+        "stoch_k": 7.3,
+        "cci_20": 115.58,
+        "adx_14": 24.07,
+        "momentum_10": 6.86,
+        "macd_level": 8.56,
+        "stoch_rsi_fast": 48.58,
+        "williams_r": 96.77,
+        "ultimate_osc": 26.69
       },
       "moving_averages": {
-        "ema_10": 164.7,
-        "sma_10": 164.69,
-        "ema_20": 170.06,
-        "sma_20": 167.43,
-        "ema_30": 177.45,
-        "sma_30": 173.23,
-        "ema_50": 190.14,
-        "sma_50": 198.59,
-        "ema_100": 204.53,
-        "sma_100": 215.49,
-        "ema_200": 224.61,
-        "sma_200": 203.42,
-        "ichimoku_base": 178.98,
-        "vwma_20": 170.14,
-        "hull_9": 162.98
+        "ema_10": 162.88,
+        "sma_10": 163.34,
+        "ema_20": 168.11,
+        "sma_20": 165.52,
+        "ema_30": 175.19,
+        "sma_30": 172.33,
+        "ema_50": 187.77,
+        "sma_50": 193.6,
+        "ema_100": 202.76,
+        "sma_100": 214.58,
+        "ema_200": 223.32,
+        "sma_200": 202.86,
+        "ichimoku_base": 178.13,
+        "vwma_20": 167.59,
+        "hull_9": 158.09
       },
       "url": "https://in.tradingview.com/symbols/NSE-GENESYS/technicals/",
-      "scraped_at": "2026-12-14T18:34:16.904Z"
+      "scraped_at": "2026-12-16T13:31:53.767Z"
     },
     "GENUSPAPER": {
       "summary": {
@@ -41467,35 +41467,35 @@
       "summary": {
         "verdict": "Buy",
         "buy_count": 1,
-        "sell_count": 2,
-        "neutral_count": 8
+        "sell_count": 1,
+        "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 41.65,
-        "stoch_k": 62.69,
-        "cci_20": 21.24,
-        "adx_14": 21.89,
-        "momentum_10": 2.86,
-        "macd_level": 3.21,
-        "stoch_rsi_fast": 91.91,
-        "williams_r": 35.49,
-        "ultimate_osc": 50.31
+        "rsi_14": 33.93,
+        "stoch_k": 38.9,
+        "cci_20": 86.47,
+        "adx_14": 20.48,
+        "momentum_10": 1.55,
+        "macd_level": 3.19,
+        "stoch_rsi_fast": 69.97,
+        "williams_r": 88.92,
+        "ultimate_osc": 43.92
       },
       "moving_averages": {
-        "ema_10": 76.13,
-        "sma_10": 75.16,
-        "ema_20": 78.14,
-        "sma_20": 76.93,
-        "ema_30": 80.5,
-        "sma_30": 81.64,
-        "ema_50": 83.95,
-        "sma_50": 86.69,
-        "ichimoku_base": 82.14,
-        "vwma_20": 77.4,
-        "hull_9": 77.94
+        "ema_10": 75.2,
+        "sma_10": 74.86,
+        "ema_20": 77.27,
+        "sma_20": 75.51,
+        "ema_30": 79.61,
+        "sma_30": 80.54,
+        "ema_50": 83.14,
+        "sma_50": 86.1,
+        "ichimoku_base": 82.12,
+        "vwma_20": 76.64,
+        "hull_9": 74.99
       },
       "url": "https://in.tradingview.com/symbols/NSE-SHANKESH/technicals/",
-      "scraped_at": "2026-12-14T20:22:57.897Z"
+      "scraped_at": "2026-12-16T13:41:39.602Z"
     },
     "UPHOT": {
       "summary": {
@@ -43625,69 +43625,69 @@
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 29.29,
-        "stoch_k": 7.39,
-        "cci_20": 129.26,
-        "adx_14": 18.89,
-        "momentum_10": 34.1,
-        "macd_level": 15.28,
-        "stoch_rsi_fast": 0,
-        "williams_r": 95.78,
-        "ultimate_osc": 34.82
+        "rsi_14": 49.65,
+        "stoch_k": 27.96,
+        "cci_20": 12.48,
+        "adx_14": 17.91,
+        "momentum_10": 7,
+        "macd_level": 12.58,
+        "stoch_rsi_fast": 49.43,
+        "williams_r": 44.89,
+        "ultimate_osc": 44.06
       },
       "moving_averages": {
-        "ema_10": 418.37,
-        "sma_10": 417.59,
-        "ema_20": 431.7,
-        "sma_20": 437.58,
-        "ema_30": 439.9,
-        "sma_30": 449.03,
-        "ema_50": 450.46,
-        "sma_50": 451.66,
-        "ema_100": 459.7,
-        "sma_100": 482.51,
-        "ema_200": 464.83,
-        "sma_200": 445.9,
+        "ema_10": 420.58,
+        "sma_10": 416.43,
+        "ema_20": 430.39,
+        "sma_20": 434.53,
+        "ema_30": 437.95,
+        "sma_30": 447.21,
+        "ema_50": 448.44,
+        "sma_50": 449.94,
+        "ema_100": 458.3,
+        "sma_100": 480.74,
+        "ema_200": 464.02,
+        "sma_200": 445.91,
         "ichimoku_base": 450.5,
-        "vwma_20": 434.29,
-        "hull_9": 402.92
+        "vwma_20": 432.31,
+        "hull_9": 409.72
       },
       "url": "https://in.tradingview.com/symbols/NSE-LANDMARK/technicals/",
-      "scraped_at": "2026-12-14T19:15:28.096Z"
+      "scraped_at": "2026-12-16T13:36:14.519Z"
     },
     "MANIKA": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 0,
-        "sell_count": 2,
+        "buy_count": 1,
+        "sell_count": 1,
         "neutral_count": 9
       },
       "oscillators": {
-        "rsi_14": 40.47,
-        "stoch_k": 30.87,
-        "cci_20": 163.24,
-        "adx_14": 9.65,
-        "momentum_10": 0.95,
-        "macd_level": 0.48,
-        "stoch_rsi_fast": 46.71,
-        "williams_r": 92.34,
-        "ultimate_osc": 33.36
+        "rsi_14": 40.03,
+        "stoch_k": 10.6,
+        "cci_20": 176.44,
+        "adx_14": 10.6,
+        "momentum_10": 1.95,
+        "macd_level": 0.63,
+        "stoch_rsi_fast": 11.79,
+        "williams_r": 97.83,
+        "ultimate_osc": 33.83
       },
       "moving_averages": {
-        "ema_10": 45.77,
-        "sma_10": 46,
-        "ema_20": 46.15,
-        "sma_20": 45.91,
-        "ema_30": 46.42,
-        "sma_30": 46.97,
-        "ema_50": 46.79,
-        "sma_50": 47.86,
-        "ichimoku_base": 47.76,
-        "vwma_20": 45.9,
-        "hull_9": 45.44
+        "ema_10": 45.28,
+        "sma_10": 45.6,
+        "ema_20": 45.82,
+        "sma_20": 45.65,
+        "ema_30": 46.16,
+        "sma_30": 46.62,
+        "ema_50": 46.6,
+        "sma_50": 47.93,
+        "ichimoku_base": 47.7,
+        "vwma_20": 45.53,
+        "hull_9": 44.2
       },
       "url": "https://in.tradingview.com/symbols/NSE-MANIKA/technicals/",
-      "scraped_at": "2026-12-14T19:23:35.791Z"
+      "scraped_at": "2026-12-16T13:36:27.187Z"
     },
     "MARSONS": {
       "summary": {
@@ -45954,40 +45954,40 @@
     "VENUSREM": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
+        "buy_count": 0,
         "sell_count": 3,
-        "neutral_count": 7
+        "neutral_count": 8
       },
       "oscillators": {
-        "rsi_14": 43.4,
-        "stoch_k": 25.3,
-        "cci_20": 111.4,
-        "adx_14": 7.8,
-        "momentum_10": 48.3,
-        "macd_level": 13.9,
-        "stoch_rsi_fast": 12.8,
-        "williams_r": 85.5,
-        "ultimate_osc": 39.7
+        "rsi_14": 35.8,
+        "stoch_k": 9.9,
+        "cci_20": 245.7,
+        "adx_14": 8.7,
+        "momentum_10": 106,
+        "macd_level": 23.3,
+        "stoch_rsi_fast": 0,
+        "williams_r": 95,
+        "ultimate_osc": 28.9
       },
       "moving_averages": {
-        "ema_10": 1442.8,
-        "sma_10": 1444.8,
-        "ema_20": 1453,
-        "sma_20": 1466.2,
-        "ema_30": 1464,
-        "sma_30": 1452.1,
-        "ema_50": 1488.3,
-        "sma_50": 1492.2,
-        "ema_100": 1493.6,
-        "sma_100": 1564.7,
-        "ema_200": 1360.7,
-        "sma_200": 1387.8,
-        "ichimoku_base": 1494.6,
-        "vwma_20": 1472.3,
-        "hull_9": 1420.9
+        "ema_10": 1417.2,
+        "sma_10": 1428,
+        "ema_20": 1437.4,
+        "sma_20": 1448.7,
+        "ema_30": 1451.9,
+        "sma_30": 1456.2,
+        "ema_50": 1479,
+        "sma_50": 1475.4,
+        "ema_100": 1488.7,
+        "sma_100": 1558.7,
+        "ema_200": 1360.9,
+        "sma_200": 1393.9,
+        "ichimoku_base": 1462.8,
+        "vwma_20": 1449.5,
+        "hull_9": 1379.2
       },
       "url": "https://in.tradingview.com/symbols/NSE-VENUSREM/technicals/",
-      "scraped_at": "2026-12-14T21:00:04.663Z"
+      "scraped_at": "2026-12-16T13:44:52.722Z"
     },
     "AGOL": {
       "summary": {
@@ -47483,23 +47483,27 @@
     "JKSHAH": {
       "summary": {
         "verdict": "Buy",
-        "buy_count": 1,
+        "buy_count": 0,
         "sell_count": 1,
-        "neutral_count": 3
+        "neutral_count": 5
       },
       "oscillators": {
-        "rsi_14": 30.42,
-        "stoch_k": 17.76,
-        "momentum_10": 18.13,
-        "williams_r": 78.84
+        "rsi_14": 26.06,
+        "stoch_k": 9.99,
+        "cci_20": 158.89,
+        "momentum_10": 40.53,
+        "williams_r": 96.75
       },
       "moving_averages": {
-        "ema_10": 176.78,
-        "sma_10": 180.84,
-        "hull_9": 165.5
+        "ema_10": 169.78,
+        "sma_10": 173.08,
+        "ema_20": 180.74,
+        "sma_20": 180.74,
+        "vwma_20": 185.43,
+        "hull_9": 156.66
       },
       "url": "https://in.tradingview.com/symbols/NSE-JKSHAH/technicals/",
-      "scraped_at": "2026-12-14T19:04:33.421Z"
+      "scraped_at": "2026-12-16T13:35:49.044Z"
     },
     "BRAHMVIRAT": {
       "summary": {
@@ -47830,8 +47834,8 @@
     }
   },
   "total_companies_covered": 1282,
-  "last_batch_ok": 1041,
+  "last_batch_ok": 69,
   "last_batch_fail": 0,
-  "last_batch_skipped_empty": 79,
-  "last_batch_resumed": 0
+  "last_batch_skipped_empty": 10,
+  "last_batch_resumed": 1041
 }
