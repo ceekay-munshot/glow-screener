@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:33:03.920Z",
+  "generated_at": "2026-12-20T23:15:33.916Z",
   "pli": {
     "existing": 176,
     "discovered": 0,
@@ -15,7 +15,7 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2&MenuId=1",
       "label": "PIB — recent press releases",
       "category": "pli",
-      "at": "2026-12-14T09:33:00.926Z",
+      "at": "2026-12-20T23:15:31.252Z",
       "fc_status": 401,
       "outcome": "fc_http_error",
       "error_body": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
@@ -24,7 +24,7 @@
       "url": "https://pib.gov.in/indexd.aspx",
       "label": "PIB — home",
       "category": "pli",
-      "at": "2026-12-14T09:33:01.658Z",
+      "at": "2026-12-20T23:15:31.847Z",
       "fc_status": 401,
       "outcome": "fc_http_error",
       "error_body": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
@@ -33,7 +33,7 @@
       "url": "https://www.dpiit.gov.in/whats-new",
       "label": "DPIIT — what's new",
       "category": "pli",
-      "at": "2026-12-14T09:33:02.221Z",
+      "at": "2026-12-20T23:15:32.363Z",
       "fc_status": 401,
       "outcome": "fc_http_error",
       "error_body": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
@@ -42,7 +42,7 @@
       "url": "https://mnre.gov.in/whats-new/",
       "label": "MNRE — what's new",
       "category": "renewable",
-      "at": "2026-12-14T09:33:02.791Z",
+      "at": "2026-12-20T23:15:32.882Z",
       "fc_status": 401,
       "outcome": "fc_http_error",
       "error_body": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
@@ -51,7 +51,7 @@
       "url": "https://mnre.gov.in/press-releases/",
       "label": "MNRE — press releases",
       "category": "renewable",
-      "at": "2026-12-14T09:33:03.355Z",
+      "at": "2026-12-20T23:15:33.398Z",
       "fc_status": 401,
       "outcome": "fc_http_error",
       "error_body": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
