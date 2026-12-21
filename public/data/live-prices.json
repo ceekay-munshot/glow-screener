@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:53:17.246Z",
+  "generated_at": "2026-12-21T19:43:51.106Z",
   "source": "Munshot quote API (fastapi.muns.io/stock-data)",
   "note": "Live intraday snapshot per basket ticker. dayHigh/dayLow drive intraday target/SL touch detection; current is the latest traded price.",
   "ticker_count": 7,
@@ -12,11 +12,11 @@
       "dayLow": 477,
       "week52High": 519.9,
       "week52Low": 216.8,
-      "ma50": 431.2,
-      "ma200": 375.45,
-      "vol10d": 126604,
+      "ma50": 430.76,
+      "ma200": 376.01,
+      "vol10d": 143611,
       "marketCap": 17774196496.25,
-      "yearlyChangePct": 44.46
+      "yearlyChangePct": 0
     },
     "KAMDHENU": {
       "current": 37.86,
@@ -26,11 +26,11 @@
       "dayLow": 37.28,
       "week52High": 43.7,
       "week52Low": 16.15,
-      "ma50": 37.05,
-      "ma200": 31.26,
-      "vol10d": 1243254,
-      "marketCap": 10672090552.05,
-      "yearlyChangePct": 67.33
+      "ma50": 37.03,
+      "ma200": 31.31,
+      "vol10d": 1249701,
+      "marketCap": 10672090380,
+      "yearlyChangePct": 0
     },
     "GALAPREC": {
       "current": 1400,
@@ -40,11 +40,11 @@
       "dayLow": 1354.2,
       "week52High": 1436.4,
       "week52Low": 671.2,
-      "ma50": 1149.01,
-      "ma200": 1001.7,
-      "vol10d": 710090,
+      "ma50": 1148.76,
+      "ma200": 1002.99,
+      "vol10d": 739227,
       "marketCap": 17942680000,
-      "yearlyChangePct": 68.3
+      "yearlyChangePct": 0
     },
     "ARROWGREEN": {
       "current": 734.1,
@@ -54,11 +54,11 @@
       "dayLow": 706.95,
       "week52High": 952.75,
       "week52Low": 341.95,
-      "ma50": 712.44,
-      "ma200": 642.07,
-      "vol10d": 558441,
-      "marketCap": 11076054917.44,
-      "yearlyChangePct": 38.01
+      "ma50": 708.74,
+      "ma200": 643.21,
+      "vol10d": 567573,
+      "marketCap": 11076055285.8,
+      "yearlyChangePct": 0
     },
     "MANAKSTEEL": {
       "current": 188.84,
@@ -66,13 +66,13 @@
       "prevClose": 179.85,
       "dayHigh": 188.84,
       "dayLow": 188.84,
-      "week52High": 179.85,
+      "week52High": 188.84,
       "week52Low": 45.11,
-      "ma50": 126.3,
-      "ma200": 88.05,
-      "vol10d": 367885,
-      "marketCap": 12375449762.01,
-      "yearlyChangePct": 154.35
+      "ma50": 126.61,
+      "ma200": 88.19,
+      "vol10d": 390763,
+      "marketCap": 12375450002,
+      "yearlyChangePct": 0
     },
     "STUDDS": {
       "current": 457.95,
@@ -82,11 +82,11 @@
       "dayLow": 453.3,
       "week52High": 559.9,
       "week52Low": 380,
-      "ma50": 422.53,
-      "ma200": 449.99,
-      "vol10d": 627876,
-      "marketCap": 18021890010.39,
-      "yearlyChangePct": -13.61
+      "ma50": 422.57,
+      "ma200": 449.64,
+      "vol10d": 573278,
+      "marketCap": 18021889530,
+      "yearlyChangePct": 0
     },
     "IVALUE": {
       "current": 315.72,
@@ -96,11 +96,11 @@
       "dayLow": 292,
       "week52High": 329,
       "week52Low": 182.35,
-      "ma50": 234.47,
-      "ma200": 248.21,
-      "vol10d": 7520458,
-      "marketCap": 17286825602.04,
-      "yearlyChangePct": 4.98
+      "ma50": 234.51,
+      "ma200": 248.32,
+      "vol10d": 8702821,
+      "marketCap": 17286825535.2,
+      "yearlyChangePct": 0
     }
   }
 }
