@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:13:49.982Z",
+  "generated_at": "2026-12-28T20:41:24.272Z",
   "source": "Munshot quote API (fastapi.muns.io/stock-data)",
   "note": "Live intraday snapshot per basket ticker. dayHigh/dayLow drive intraday target/SL touch detection; current is the latest traded price.",
   "ticker_count": 6,
@@ -12,11 +12,11 @@
       "dayLow": 491.55,
       "week52High": 519.9,
       "week52Low": 216.8,
-      "ma50": 434.94,
-      "ma200": 379.88,
-      "vol10d": 153622,
+      "ma50": 435.22,
+      "ma200": 380.55,
+      "vol10d": 183275,
       "marketCap": 18535284805.75,
-      "yearlyChangePct": 47.93
+      "yearlyChangePct": 0
     },
     "GALAPREC": {
       "current": 1515.5,
@@ -24,13 +24,13 @@
       "prevClose": 1412,
       "dayHigh": 1535,
       "dayLow": 1383,
-      "week52High": 1438.5,
+      "week52High": 1535,
       "week52Low": 671.2,
-      "ma50": 1171.75,
-      "ma200": 1014.6,
-      "vol10d": 784442,
+      "ma50": 1173.28,
+      "ma200": 1016.1,
+      "vol10d": 877409,
       "marketCap": 19422951100,
-      "yearlyChangePct": 80.82
+      "yearlyChangePct": 0
     },
     "NDRAUTO": {
       "current": 769,
@@ -40,11 +40,11 @@
       "dayLow": 752,
       "week52High": 930.95,
       "week52Low": 605.05,
-      "ma50": 716.91,
-      "ma200": 755.07,
-      "vol10d": 16191,
+      "ma50": 717.51,
+      "ma200": 755.32,
+      "vol10d": 16883,
       "marketCap": 18344679560,
-      "yearlyChangePct": -7.56
+      "yearlyChangePct": 0
     },
     "IVALUE": {
       "current": 317.39,
@@ -54,11 +54,11 @@
       "dayLow": 306.12,
       "week52High": 343.77,
       "week52Low": 182.35,
-      "ma50": 241.08,
-      "ma200": 249.96,
-      "vol10d": 6386622,
-      "marketCap": 17378264949.46,
-      "yearlyChangePct": 15.17
+      "ma50": 241.24,
+      "ma200": 250.07,
+      "vol10d": 6340459,
+      "marketCap": 17378264147.4,
+      "yearlyChangePct": 0
     },
     "NGLFINE": {
       "current": 3033.7,
@@ -68,11 +68,11 @@
       "dayLow": 3010.1,
       "week52High": 3602,
       "week52Low": 1280,
-      "ma50": 2820.13,
-      "ma200": 2762.76,
-      "vol10d": 4230,
-      "marketCap": 18742271107.14,
-      "yearlyChangePct": 138.03
+      "ma50": 2818.96,
+      "ma200": 2764.9,
+      "vol10d": 3829,
+      "marketCap": 18742271408.8,
+      "yearlyChangePct": 0
     },
     "TPLPLASTEH": {
       "current": 84.87,
@@ -82,11 +82,11 @@
       "dayLow": 81.25,
       "week52High": 95.32,
       "week52Low": 50.01,
-      "ma50": 73.35,
-      "ma200": 70.63,
-      "vol10d": 1053746,
-      "marketCap": 6620114824.24,
-      "yearlyChangePct": 26.97
+      "ma50": 73.44,
+      "ma200": 70.67,
+      "vol10d": 1113494,
+      "marketCap": 6620114610,
+      "yearlyChangePct": 0
     }
   }
 }
