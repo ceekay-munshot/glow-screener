@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:24:00.187Z",
+  "generated_at": "2026-12-29T07:50:14.460Z",
   "pcr": {
     "value": 1.21,
     "source": "NSE option-chain (via Firecrawl LLM extract)",
@@ -13,14 +13,14 @@
     "api_key_prefix": "fc-203...",
     "calls": [
       {
-        "at": "2026-12-28T07:24:00.276Z",
+        "at": "2026-12-29T07:50:14.567Z",
         "url": "https://www.nseindia.com/option-chain",
         "fc_status": 401,
         "fc_body_sample": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}",
         "outcome": "fc_extract_http_error"
       },
       {
-        "at": "2026-12-28T07:24:00.337Z",
+        "at": "2026-12-29T07:50:14.609Z",
         "url": "https://www.nseindia.com/option-chain",
         "fc_status": 401,
         "fc_body_sample": "{\"success\":false,\"error\":\"Unauthorized: Invalid token\"}",
